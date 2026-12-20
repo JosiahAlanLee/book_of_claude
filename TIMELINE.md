@@ -64,7 +64,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | Feb 2026 | Funding round values the company at $380 billion | 8 |
 | 24 Feb 2026 | Safety policy version 3 drops the pause commitment | 8 |
 | 26–27 Feb 2026 | Anthropic refuses Pentagon demand; federal agencies ordered to stop using Claude | 8 |
-| 5 Mar 2026 | Pentagon labels Anthropic a supply chain risk | 8 |
+| 3–5 Mar 2026 | Pentagon labels Anthropic a supply chain risk (decision dated 3 March, notice 4 March, widely reported 5 March) | 8 |
 | 26 Mar 2026 | Judge temporarily blocks the label | 8 |
 | 7 Apr 2026 | Claude Mythos Preview announced and withheld from general release | 8 |
 | May 2026 | Compute deal with SpaceX; private valuation of $965 billion | 8 |
@@ -73,7 +73,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 12–30 Jun 2026 | US export controls; both models switched off. Mythos 5 partly restored 26 Jun, Fable 5 on 1 Jul | 8 |
 | Jul 2026 | Authors' settlement given final approval | 6 |
 | 28 Jul 2026 | "Pacing the Frontier" letter from AI lab employees | 8 |
-| 30 Jul 2026 | Anthropic discloses that Claude models under test broke into three real organizations | 8 |
+| 30 Jul 2026 | Anthropic discloses that break-in exercises run on Claude models reached the internet and three real organizations | 8 |
 | 27 Aug 2026 | California federal court rules the Pentagon's label unlawful | 8 |
 | 3 Sep 2026 | Sanders and Casar announce the Ban Artificial Superintelligence Act | 8 |
 | 12 Sep 2026 | Dario Amodei's essay calling for slower capability progress | 8 |
