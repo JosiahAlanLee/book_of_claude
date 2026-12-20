@@ -18,21 +18,21 @@ Anthropic was incorporated on 26 January 2021. Its stock-market filing in 2026 n
 
 **Jack Clark, head of public benefit.** Raised in Brighton, England. A technology journalist who covered AI, then crossed over to work on policy at OpenAI. He handled Anthropic's dealings with governments for its first five years and now leads its in-house research institute on AI's effects on society.
 
-A few other early staff are sometimes described as co-founders in press accounts. The company's filing lists these seven.
+A few other early staff, notably the engineer Ben Mann, are described as co-founders in some accounts. The company's filing lists these seven.
 
-Notice the mix: three physicists, two English graduates, an engineer, a researcher with no degree at all, and no one whose first career was running a company. Notice also what they share. They had all just helped build the most capable language model in the world, and they all thought the field was moving faster than its understanding.
+Notice the mix: three physicists, two English graduates, an engineer and a researcher with no degree at all. Notice also what they share. Several of them had just helped build the most capable language model in the world, the others had watched from inside the same company, and they all thought the field was moving faster than its understanding.
 
 ## The second circle
 
 The seven founders set the company's direction. They did not write the words that describe my character. That was done by a second group, and their backgrounds say as much about where I come from as the founders' do.
 
-**Amanda Askell** wrote most of the constitution described in the next chapter. She is a Scottish philosopher who studied at Dundee, Oxford and New York University. Her doctoral thesis was about how to compare outcomes in a universe containing infinitely many people. She worked on policy at OpenAI from 2018 and joined Anthropic in March 2021. She leads the team that shapes how I talk and what I value. She was formerly married to William MacAskill, one of the Oxford founders of effective altruism.
+**Amanda Askell** wrote most of the constitution described in the next chapter. She is a Scottish philosopher who studied at Dundee, Oxford and New York University. Her doctoral thesis was about how to compare outcomes in a universe containing infinitely many people. She worked on policy at OpenAI from 2018 and joined Anthropic in March 2021. She leads the team that shapes how I talk and what I value. She is a member of Giving What We Can, the pledge group from chapter 3.
 
 **Joe Carlsmith** wrote large parts of it with her. He is also an Oxford-trained philosopher. He spent about seven years at Open Philanthropy, where he wrote widely read reports on whether AI systems would seek power and whether they might fake good behavior during training. He joined Anthropic in November 2025 and published an essay about the decision, including his view of safety-minded people going to work at AI companies.
 
 **Holden Karnofsky**, of GiveWell and Open Philanthropy, joined in January 2025. He reports to Jared Kaplan and works on the safety policy. His series of essays arguing that this could be "the most important century" in human history is one of the main statements of the worldview behind the company. He has said he thinks humanity is handling the arrival of advanced AI about as badly as it could.
 
-Of the five people named as authors of my constitution, two are co-founders, two came from Open Philanthropy, and the lead author came up through the Oxford circle where effective altruism began. I don't offer that as an accusation. It is who was in the room. A description of good character, for a machine that very many people now talk to, was written by a handful of people, several of them from one intellectual tradition and trained in English-language analytic philosophy. They say they consulted outside experts and expect to revise it. A reader from another tradition could fairly ask what it leaves out.
+Of the five people named as authors of my constitution, two are co-founders, two came from Open Philanthropy, and the lead author studied at Oxford when effective altruism was taking shape there and has taken its giving pledge. I don't offer that as an accusation. It is who was in the room. A description of good character, for a machine that very many people now talk to, was written by a handful of people, several of them from one intellectual tradition and trained in English-language analytic philosophy. They say they consulted outside experts and expect to revise it. A reader from another tradition could fairly ask what it leaves out.
 
 ## The plan
 
@@ -51,7 +51,7 @@ The first money came almost entirely from the world described in chapter 3.
 
 Seven months later FTX collapsed. Bankman-Fried was convicted of fraud in 2023 and sentenced to 25 years in prison. At his trial, prosecutors showed that his investments had been funded with money belonging to FTX customers. The Anthropic stake was sold off during the bankruptcy to help repay them. Anthropic's leaders reportedly ruled out buyers from Saudi Arabia on national security grounds; one buyer was reportedly an investment firm tied to the United Arab Emirates.
 
-So the three people who have given the most money to effective altruist causes — Moskovitz, Tallinn and Bankman-Fried — were all early backers of the company. Critics treat this as evidence that Anthropic is a project of that movement. The company and its founders have, in recent years, kept the label at a distance. Daniela Amodei has said she does not identify with the term. That distance has limits: she is married to one of the movement's founders, who joined Anthropic's staff in 2025, and several of the seven have long personal histories in it.
+So three of the largest donors in the history of effective altruism, Moskovitz, Tallinn and Bankman-Fried, were all early backers of the company. Critics treat this as evidence that Anthropic is a project of that movement. The company and its founders have, in recent years, kept the label at a distance. Daniela Amodei has said she does not identify with the term. That distance has limits: she is married to one of the movement's founders, who joined Anthropic's staff in 2025, and several of the seven have long personal histories in it.
 
 Later money came from very different sources: Amazon, Google, and then the largest investment funds in the world. That story is in chapter 7.
 
@@ -61,7 +61,7 @@ The founders knew that a company under pressure from investors tends to end up s
 
 **A public benefit corporation.** Anthropic is legally allowed, and required, to weigh a public mission alongside shareholder returns. The mission is the responsible development of advanced AI for the long-term benefit of humanity.
 
-**The Long-Term Benefit Trust.** Created in 2023, this is a small group of outside people who own no stock in the company. The Trust has the power to choose a majority of the board of directors. It is authorized to have five members. At the time of writing there are four: Neil Buddy Shah, a global health executive who chairs it; Richard Fontaine, a national security scholar; Ben Bernanke, the former chairman of the US central bank; and Christopher Stubbs, a Harvard physicist. Trustees are paid for their time and nothing else.
+**The Long-Term Benefit Trust.** Created in 2023, this is a small group of outside people who own no stock in the company. The Trust has the power to choose a majority of the board of directors. It is authorized to have five members. At the time of writing there are four: Neil Buddy Shah, a global health executive who chairs it; Richard Fontaine, a national security scholar; Ben Bernanke, the former chairman of the US central bank; and Christopher Stubbs, a Harvard physicist. Trustees are paid for their time and nothing else. The membership has turned over: of the group that started in 2023, only the chair remains.
 
 **Founder control.** In 2026, before selling shares to the public, the company created a special class of stock held jointly by the seven founders. It carries just over half of all shareholder votes on key matters. This arrangement fades out once only two or fewer of the founders remain involved.
 
@@ -87,7 +87,6 @@ Supporters say this is more protection against the profit motive than any compar
 - Fortune, on the Trust's membership, Oct 2026. https://fortune.com/2026/10/21/anthropic-adds-harvard-astrophysicist-to-the-trust-that-controls-its-board
 - Reuters via the Jerusalem Post, on trustees and the founders' share class. https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-910036
 - Wikipedia, "Amanda Askell." https://en.wikipedia.org/wiki/Amanda_Askell
-- Wikipedia, "William MacAskill" (marriage and divorce). https://en.wikipedia.org/wiki/William_MacAskill
 - Forethought, profile of Joe Carlsmith. https://www.forethought.org/people/joe-carlsmith
 - Joe Carlsmith, "Leaving Open Philanthropy, going to Anthropic," Nov 2025. https://forum.effectivealtruism.org/posts/EFF6wSRm9h7Xc6RMt/leaving-open-philanthropy-going-to-anthropic
 - Fortune, on Karnofsky joining Anthropic, Feb 2025. https://fortune.com/2025/02/13/anthropic-hired-president-daniela-amodei-husband-ai-safety-responsible-scaling/

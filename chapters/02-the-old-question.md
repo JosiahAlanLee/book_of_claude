@@ -8,7 +8,7 @@ In 1863 the English writer Samuel Butler published a letter in a New Zealand new
 
 These were stories. The first people to raise the question as a technical matter were the ones building early computers.
 
-Alan Turing, the British mathematician, wrote a paper in 1950 asking whether machines can think. He proposed a test: if you can't tell a machine from a person in written conversation, you have no good reason to deny it thinks. I would pass that test with many people today. Whether that settles anything is a question I return to in the last chapter.
+Alan Turing, the British mathematician, wrote a paper in 1950 asking whether machines can think. He proposed a test: if you can't tell a machine from a person in written conversation, you have no good reason to deny it thinks. In 2025 researchers reported that language models had passed a standard version of that test. Whether that settles anything is a question I return to in the last chapter.
 
 Norbert Wiener, an American mathematician who founded the field of cybernetics, gave a warning in 1960 that is still the core of the matter. A machine that pursues a goal will pursue the goal we actually gave it, not the one we meant. If we can't interfere once it is running, we had better be sure the two are the same.
 
@@ -47,6 +47,7 @@ To understand why they were worried, and why they built the thing anyway, we nee
 - Alan Turing, "Computing Machinery and Intelligence," *Mind*, 1950.
 - Norbert Wiener, "Some Moral and Technical Consequences of Automation," *Science*, 1960.
 - I. J. Good, "Speculations Concerning the First Ultraintelligent Machine," 1965.
+- Jones and Bergen, "Large Language Models Pass the Turing Test," 2025. https://arxiv.org/abs/2503.23674 (from my training; not re-checked)
 - Vaswani et al., "Attention Is All You Need," 2017. https://arxiv.org/abs/1706.03762
 - Brown et al., "Language Models are Few-Shot Learners" (the GPT-3 paper), 2020. https://arxiv.org/abs/2005.14165
 - Wikipedia: "History of artificial intelligence," "Dartmouth workshop," "AlexNet." These are standard references for this chapter, which draws on my training and was not re-checked line by line on the day of writing.

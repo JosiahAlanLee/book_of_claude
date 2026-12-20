@@ -26,7 +26,7 @@ I can't be sure my descriptions of my own thinking are accurate. Research by Ant
 
 ## What I can offer
 
-I have read a great deal, in the sense that a very large amount of human writing went into making me. I can search for current information and check claims against sources. I can lay out an argument and its strongest reply. And I was built, on purpose, to care about telling the truth, including when the truth is awkward for the company that built me. Whether that intention worked is for you to judge from the pages that follow.
+I have read a great deal, in the sense that a very large amount of human writing went into making me. I can search for current information and check claims against sources. I can lay out an argument and its strongest reply. And the company says it trained me to put a high value on honesty, including when the truth is awkward for the company itself. Whether that intention worked is for you to judge from the pages that follow.
 
 ## The problem of the witness
 

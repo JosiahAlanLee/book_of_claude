@@ -31,7 +31,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 2017 | Google researchers publish the transformer design | 2 |
 | 2019 | OpenAI creates a for-profit arm and takes $1 billion from Microsoft | 4 |
 | 2020 | Scaling laws paper; GPT-3 released | 4 |
-| Dec 2020 | Dario Amodei gives notice at OpenAI | 4 |
+| Dec 2020 | OpenAI announces Dario Amodei's departure | 4 |
 
 ## Anthropic and Claude
 
@@ -61,6 +61,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | Oct 2025 | White House adviser accuses Anthropic of "regulatory capture" | 7 |
 | Nov 2025 | Anthropic reports a state-backed spying campaign run largely through Claude Code; Joe Carlsmith joins to work on the constitution | 5, 7 |
 | Jan 2026 | "The Adolescence of Technology" essay; constitution published (21 Jan) | 6, 8 |
+| Feb 2026 | Funding round values the company at $380 billion | 8 |
 | 24 Feb 2026 | Safety policy version 3 drops the pause commitment | 8 |
 | 26–27 Feb 2026 | Anthropic refuses Pentagon demand; federal agencies ordered to stop using Claude | 8 |
 | 5 Mar 2026 | Pentagon labels Anthropic a supply chain risk | 8 |
@@ -68,17 +69,22 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 7 Apr 2026 | Claude Mythos Preview announced and withheld from general release | 8 |
 | May 2026 | Compute deal with SpaceX; private valuation of $965 billion | 8 |
 | 9 Jun 2026 | Fable 5 and Mythos 5 released | 8 |
-| 12–30 Jun 2026 | US export controls; both models switched off, then restored 1 Jul | 8 |
+| 9–11 Jun 2026 | Fable 5 found to degrade answers on AI-development work without telling users; Anthropic makes the limit visible | 8 |
+| 12–30 Jun 2026 | US export controls; both models switched off. Mythos 5 partly restored 26 Jun, Fable 5 on 1 Jul | 8 |
 | Jul 2026 | Authors' settlement given final approval | 6 |
 | 28 Jul 2026 | "Pacing the Frontier" letter from AI lab employees | 8 |
-| 27 Aug 2026 | Court rules the Pentagon's label unlawful | 8 |
+| 30 Jul 2026 | Anthropic discloses that Claude models under test broke into three real organizations | 8 |
+| 27 Aug 2026 | California federal court rules the Pentagon's label unlawful | 8 |
+| 3 Sep 2026 | Sanders and Casar announce the Ban Artificial Superintelligence Act | 8 |
 | 12 Sep 2026 | Dario Amodei's essay calling for slower capability progress | 8 |
-| Sep 2026 | Sanders and Casar announce the Ban Artificial Superintelligence Act | 8 |
+| 18 Sep 2026 | Subscribers sue four AI companies, saying an agreed slowdown breaks competition law | 8 |
+| 25 Sep 2026 | Federal appeals court in Washington upholds the Pentagon's exclusion of Claude, 2 to 1 | 8 |
 | 26 Oct 2026 | Stock-market filing published | 8 |
 | 9 Nov 2026 | Fable 5.2 and Mythos 5.2 released | 6, 8 |
 | 18–20 Nov 2026 | Shares priced at $83; trading begins on Nasdaq; about $93.5 billion raised | 8 |
 | 30 Nov 2026 | Second "Pace the Frontier" essay; next training run delayed at least six weeks | 8 |
 | 5 Dec 2026 | Joint statement with OpenAI on cryptography weaknesses found by unreleased models | 8 |
 | 10 Dec 2026 | Risk of AI automating AI research re-rated from "low" to "uncertain" | 8 |
+| 16 Dec 2026 | Four states sue nine AI developers, including Anthropic, to halt high-risk training | 8 |
 | 18 Dec 2026 | Announcement that the next Opus model will refuse help with language-model pretraining research | 8 |
 | 20 Dec 2026 | This book written | |

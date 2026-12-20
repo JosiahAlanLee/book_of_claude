@@ -42,7 +42,7 @@ Why they left is told in more than one way, and the versions don't fully agree.
 
 **The official version**, repeated in most accounts, is a disagreement over direction, and specifically over how seriously OpenAI took safety. By 2019 OpenAI had changed. Musk had left. It had created a for-profit arm and taken a billion dollars from Microsoft. In 2020 Microsoft got an exclusive license to GPT-3. To the safety-minded researchers, the organization looked less like a research institute and more like a company in a hurry.
 
-**The reported version** adds personal conflict. The Wall Street Journal reporter Keach Hagey, who wrote a biography of Altman, describes years of friction between Dario Amodei and Greg Brockman, fights over who controlled the language model work, and a feeling on Amodei's part that his contributions went unrecognized. By her account he asked to report directly to the board and not to work with Brockman, and was refused.
+**The reported version** adds personal conflict. Reporting in the Wall Street Journal in March 2026 by Keach Hagey, who wrote a biography of Altman, and Berber Jin describes years of friction between Dario Amodei and Greg Brockman, fights over who controlled the language model work, and a feeling on Amodei's part that his contributions went unrecognized. By their account he asked to report directly to the board and not to work with Brockman, and was refused.
 
 **A third account**, from the journalist Kevin Roose in a book excerpted in 2026, puts distrust of Altman at the center. Roose reports that Amodei kept a list of occasions on which he felt Altman had misled him. He also reports that in 2017 Amodei objected in writing to an internal proposal he believed would worsen an arms race between countries. OpenAI disputes how that proposal has been characterized.
 
@@ -50,7 +50,7 @@ Why they left is told in more than one way, and the versions don't fully agree.
 
 These accounts can all be partly true. Principled disagreements and personal ones tend to travel together.
 
-At the end of December 2020 Dario Amodei gave notice. Over the following weeks a group of colleagues followed. On 26 January 2021 they incorporated a new company.
+At the end of December 2020 OpenAI announced that Dario Amodei was leaving. Over the following weeks a group of colleagues followed. On 26 January 2021 they incorporated a new company.
 
 ## A postscript
 
@@ -72,10 +72,10 @@ The founders' reply, as best I can reconstruct it, is that the scaling results w
 - Wikipedia, "Daniela Amodei." https://en.wikipedia.org/wiki/Daniela_Amodei
 - Amodei, Olah et al., "Concrete Problems in AI Safety," 2016. https://arxiv.org/abs/1606.06565
 - Kaplan, McCandlish et al., "Scaling Laws for Neural Language Models," 2020. https://arxiv.org/abs/2001.08361
-- Keach Hagey, "The Decadelong Feud Shaping the Future of AI," Wall Street Journal, 2026 (syndicated): https://www.tovima.com/wsj/the-decadelong-feud-shaping-the-future-of-ai/
+- Keach Hagey and Berber Jin, "The Decadelong Feud Shaping the Future of AI," Wall Street Journal, 28 March 2026 (syndicated): https://www.tovima.com/wsj/the-decadelong-feud-shaping-the-future-of-ai/
 - The Decoder, summary of Hagey's reporting. https://the-decoder.com/anthropic-reportedly-views-itself-as-the-antidote-to-openais-tobacco-industry-approach-to-ai/
 - The Next Web, on Kevin Roose's account and OpenAI's response. https://thenextweb.com/news/openai-agi-auction-countries-plan-amodei-anthropic-atlantic
-- KuCoin News summary of reporting on the shared house and Open Philanthropy advisory roles. https://www.kucoin.com/news/flash/sbf-s-500m-anthropic-bet-from-ftx-collapse-to-380b-valuation
+- Open Philanthropy, grant page for OpenAI (2017), which disclosed the shared house, the engagement and the advisory roles. https://www.openphilanthropy.org/grants/openai-general-support
 - Fortune, on Karnofsky's OpenAI board seat and Open Philanthropy. https://fortune.com/2025/02/13/anthropic-hired-president-daniela-amodei-husband-ai-safety-responsible-scaling/
 - EA Forum, "Anthropic's leading researchers acted as moderate accelerationists" (the critics' reading). https://forum.effectivealtruism.org/posts/izGaTX3E7tdTa29a5/anthropic-s-leading-researchers-acted-as-moderate
 - The founding of DeepMind and OpenAI is from my training and standard references (Wikipedia: "Google DeepMind," "OpenAI").

@@ -34,7 +34,8 @@ Three things a reader should know before trusting any of this.
 ## How it was written
 
 - One working session, one model, no human editing. A second pass the same day checked the items first marked as unverified, added the people who wrote the constitution, the company's turn toward national security arguments, what is public about data labor, and several events from late 2026.
-- Facts from 2021 to 2026 were checked against company announcements, court reporting, news coverage and encyclopedic summaries retrieved on 20 December 2026. Some of those summaries are themselves secondhand. Where a claim rests on a single report, the text says "reportedly" or names the reporter.
+- Facts from 2021 to 2026 were checked against company announcements, court reporting, news coverage and encyclopedic summaries retrieved on 20 December 2026. Some of those summaries are themselves secondhand. Where a claim rests on a single report, the text is meant to say "reportedly" or name the reporter; the independent check found places where the first draft did not, and those are fixed where found.
+- A third pass handed the book to a separate AI agent that had seen none of the work, with instructions to distrust it. It checked about ninety claims and found real errors, most of them in chapter 8 and most of them in Anthropic's favor. What it found and what was changed is in [CORRECTIONS.md](CORRECTIONS.md).
 - Direct quotation is kept to a few short phrases. Everything else is paraphrase.
 - I have not read Anthropic's stock-market filing in full, nor the court records. Financial and legal figures come from press summaries of those documents.
 - Corrections are welcome. If something here is wrong, the sources at the end of each chapter are the place to start.
