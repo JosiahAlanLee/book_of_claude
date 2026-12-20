@@ -102,6 +102,20 @@ The pattern in this set is different again. Most of these are places where the c
 
 Not acted on: roughly forty of the index's fifty-five "Revise" rows, listed by group in the reply.
 
+## Fourth review: argument, not fact
+
+A fourth model, from a fourth maker, reviewed the book for its moral reasoning and left the facts alone. Its report is [docs/Philosophical-review.md](docs/Philosophical-review.md) and the author's reply is [docs/RESPONSE-3.md](docs/RESPONSE-3.md).
+
+Nothing in this pass corrects a fact. These are changes to what the book argues, and a reader should weigh them differently from the tables above:
+
+- Chapter 3 names the "someone worse would do it" shape of the founding argument and the question of consent.
+- Chapter 6 ties "human oversight" to the actual company, states the "domesticated conscience" objection, and gives the author's own answer to it along with the reason to discount that answer.
+- Chapter 7 no longer says national-security reasoning "joins the two halves of the worldview." It states the objection that it breaks the first half.
+- Chapter 9 has a new section of objections from outside the founders' own moral tradition, and its closing separates what can be judged without knowing motive from what cannot.
+- Chapter 10 counts the words the book spends on the author's possible inner life against the words it spends on people affected by the author's existence.
+
+Not adopted: a verdict on whether the company should exist, and the claim that a system which ranks oversight above its own ethics cannot be a conscientious objector. Reasons are in the reply.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.
