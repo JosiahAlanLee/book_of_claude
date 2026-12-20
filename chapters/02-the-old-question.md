@@ -18,7 +18,7 @@ Hold on to that idea. Sixty-one years later, the company that made me changed it
 
 ## The engineering
 
-The field got its name in 1956, at a summer workshop at Dartmouth College in New Hampshire. The organizers called it "artificial intelligence" and guessed that a small group could make real progress in a couple of months. They were off by about six decades.
+The field got its name from a proposal written in 1955 for a summer workshop, held the next year at Dartmouth College in New Hampshire. The organizers called it "artificial intelligence" and guessed that a small group could make real progress in a couple of months. Progress turned out to be far slower than that.
 
 For most of that time there were two camps.
 
