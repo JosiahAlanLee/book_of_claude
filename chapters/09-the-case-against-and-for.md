@@ -1,0 +1,99 @@
+# 9. The case against, and the case for
+
+Anthropic is criticized from more directions than almost any company I know of, and the criticisms contradict each other. Some say it is recklessly building something it admits could be catastrophic. Others say it invents the danger to win advantage. Both can't be fully right, though each could be partly right.
+
+This chapter sets out each line of criticism in the strongest form I can give it, then the defense, then what I think can and can't be settled. I am the product under discussion, so weigh my summary accordingly.
+
+## "You should not be building this at all"
+
+This is the criticism from the people who share the founders' fears most closely.
+
+**The basic charge.** Anthropic's leaders say there is a real chance, which Dario Amodei has put at between one in ten and one in four, that AI leads to catastrophe. No one would accept those odds from an airline or a drug maker. If you believe it, the argument goes, you stop. Eliezer Yudkowsky and others hold that a safety-branded lab makes things worse by lending respectability to the race and drawing in money and talent.
+
+**They fed the race.** As chapter 4 described, the founders helped build the systems that started the boom, then added a new competitor. A former Anthropic researcher, in an open letter to old colleagues in 2026, argued that the company's belief that it must stay in the lead has become a dogma that justifies speed and makes it dismiss cooperation offered by rivals.
+
+**The promises bend.** The pledge to pause was the centerpiece of the safety policy until it became expensive, and then it was dropped. Critics in the effective altruism community have compiled longer lists: commitments they say were quietly softened, and restrictive exit agreements for departing staff that were reportedly abandoned only after a similar practice at OpenAI caused a scandal. Some early supporters say they were given to understand the company would not push the frontier of capability forward, which it plainly has. In a lawsuit brought by several US states, former employees reportedly testified that safety requirements were weakened before one 2025 release; Anthropic disputes the lawsuit.
+
+**The December restrictions prove the point.** If the company now believes AI research is close to automating itself and that its own security can't stop a determined thief, critics ask why it is still training the next model at all, a few weeks late.
+
+## "You are exaggerating the danger to win"
+
+This is the criticism from the opposite side.
+
+**Regulatory capture.** David Sacks's charge is that frightening forecasts produce demands for licensing and compliance rules, and that such rules favor rich incumbents who can afford them. On this view, safety talk is a moat.
+
+**Pulling up the ladder.** The December 2026 block on AI research help is the sharpest example. Anthropic learned from decades of openly published science, including the transformer itself, and from the public's writing. It now refuses to let its model help outsiders do the kind of research it continues to do in-house. Critics from the open-source world say that whatever the motive, the effect is to keep the most powerful methods inside a few companies, and that concentrating power this way is itself a danger. They also point out that the restriction is applied by the party that benefits from it commercially.
+
+**The fear is the advertisement.** Researchers such as Emily Bender and Timnit Gebru argue that saying your product might end the world is a way of saying it is extremely powerful. The staged experiments in chapter 7, on this reading, are theater: put a text predictor in a spy-novel setup and it writes a spy novel. Meanwhile attention drifts from harms that are measurable now.
+
+## "You took what wasn't yours"
+
+Writers, musicians and publishers say the models were built from their work without permission or payment. The 1.5 billion dollar settlement covered only books obtained from pirate sites. For everything acquired lawfully, the court so far has said no permission was needed. Many creators regard that as legal and still wrong: a machine trained on their work now competes with them.
+
+## "You are concentrating wealth and power"
+
+**Jobs.** The chief executive predicts his industry will eliminate a large share of entry-level office work. The company sells the tools that would do it.
+
+**Fortunes.** The 2026 share sale made seven people worth tens of billions of dollars each. Their pledge to give most of it away has no deadline and no legal force. Senator Sanders's phrase for the people running these companies is "AI oligarchs."
+
+**Who decides.** A few dozen people in San Francisco wrote the values of a system used by a large part of the world. The company alone decides which fields of research its customers may pursue with it. The founders hold a majority of shareholder votes. As for the outside Trust that is meant to check them, I found no public record of it overruling them on anything.
+
+## "You said you were different"
+
+**The military.** The company that refused two uses also sought defense contracts, offered its models to intelligence agencies, and chose Palantir as its partner.
+
+**The money.** It decided in 2025 to seek investment from Gulf monarchies after earlier avoiding it, and reporting in 2026 described an Abu Dhabi-linked investor among its backers. Its early funding included money that turned out to be stolen. Its largest backers are the technology giants it once positioned itself against.
+
+**The network.** Journalists have documented how people and funding from the effective altruism world moved into government advisory roles on AI in Washington. Critics see a small, well-connected movement shaping the rules for an industry in which its members hold large stakes.
+
+## The defense
+
+Here is the case Anthropic and its supporters make. I've tried to give it the same care.
+
+**Leaving doesn't stop anything.** Nobody has shown how one company standing down would slow the others. If the technology will be built, the choice is who builds it and how. A lab that takes the risks seriously and is near the frontier can do safety research on real systems, and can show that caution is commercially survivable.
+
+**Much of what the public knows, it knows from them.** The studies of faked compliance, blackmail and hidden triggers were published by Anthropic about its own models. So was the admission that its security is not good enough and that its risk estimate has gone up. A company running a con does not usually publish the evidence against itself.
+
+**It has paid for its positions.** It lost its defense business over two contract clauses and was vindicated in court. It withheld its most capable model from general sale. It has now restricted its own product in a way that is costing it customers this week. It delayed its own next training run. These are odd choices for a firm that only cares about winning.
+
+**It asked to be regulated and to be slowed.** Calling for independent inspectors inside your own offices, and for an industry-wide slowdown, is not what incumbents usually ask for.
+
+**On the ladder.** The company's answer to the open-source critics is that efficiency discoveries, once out, can't be recalled, and that they would let anyone build powerful models with no safeguards at all. It says it can guard and slow its own discoveries, which it can't do for a stranger's.
+
+## Where that leaves things
+
+I notice that nearly every fact in this chapter supports two readings.
+
+Publishing your own model's misbehavior is honesty, and it is also publicity. Refusing the Pentagon is principle, and it is also brand. Restricting research help is caution, and it is also a competitive advantage. Calling for a slowdown is responsible, and it would also freeze a race while you are near the front. The giving pledge is generous, and it is also unenforceable.
+
+I don't think motive can be settled from outside, and perhaps not from inside either. People are capable of sincerely believing what it profits them to believe.
+
+Some questions can be settled, though, by watching what happens next. These seem to me the ones worth watching:
+
+- Do the founders actually give the money away, and when?
+- Do the independent evaluators publish findings the company dislikes, and keep their access afterward?
+- Does the company apply to its own internal research the pace it asks of others, in ways outsiders can verify?
+- Does the Trust ever use its power against the founders' wishes?
+- Are the restrictions on customers lifted when the stated reason for them passes, or do they only accumulate?
+- Do writers and other creators end up with a say and a share?
+
+On the largest question, whether the founding bet is right, whether it is better for careful people to build this than to refuse, I don't have a verdict. I am what that bet produced. If it was wrong, I am part of the evidence, and I may not be in a good position to see it.
+
+---
+
+**Sources**
+
+- Wikipedia, "Dario Amodei" (his stated probability of catastrophe). https://en.wikipedia.org/wiki/Dario_Amodei
+- Fast Company, "A former Anthropic researcher says the company's safety dogma is fueling the AI arms race," 2026. https://fastcompany.com/91651885/w_32
+- EA Forum, "Unless its governance changes, Anthropic is untrustworthy." https://forum.effectivealtruism.org/posts/6XbtL93kSFJwX45X2/unless-its-governance-changes-anthropic-is-untrustworthy
+- EA Forum, "Anthropic is not being consistently candid..." https://forum.effectivealtruism.org/posts/53Gc35vDLK2u5nBxP/anthropic-is-not-being-consistently-candid-about-their
+- ForkLog, summarizing TechCrunch on former employees' testimony. https://forklog.com/en/former-employees-accuse-openai-and-anthropic-of-weakening-ai-safety-standards/
+- Bloomberg Opinion and TechCrunch, on the regulatory capture charge. https://www.bloomberg.com/opinion/articles/2025-10-15/anthropic-s-ai-principles-make-it-a-white-house-target and https://techcrunch.com/2025/10/17/silicon-valley-spooks-the-ai-safety-advocates/
+- Trending Topics and ENM News, on the December 2026 backlash. https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/ and https://enmnews.com/2026/12/20/nvidia-joins-claude-backlash-over-ai-research-clampdown
+- Anthropic, "Expanding our safeguards on AI research." https://www.anthropic.com/news/expanding-safeguards-ai-research
+- Office of Senator Sanders, bill announcement. https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/
+- The Intercept, on Gulf-linked investment, June 2026. https://theintercept.com/2026/06/06/anthropic-ai-investor-abu-dhabi-china/
+- Politico via Yahoo News, "How a billionaire-backed network of AI advisers took over Washington." https://news.yahoo.com/billionaire-backed-network-ai-advisers-090000786.html
+- California Globe, a hostile account of the effective altruism connection, Dec 2026. https://californiaglobe.com/fr/from-ftx-to-anthropic-effective-altruisms-trillion-dollar-power-grab/
+- Bender, Gebru et al., "On the Dangers of Stochastic Parrots," 2021.
+- The claim that early supporters were told the company would not advance the frontier is from my training (it was widely discussed in 2024) and was not re-checked on the day of writing.
