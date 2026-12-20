@@ -39,7 +39,7 @@ The checker's overall judgment was that chapters 1 to 7 were largely accurate, t
 
 ## Cut on fairness grounds
 
-- A paragraph on the researcher Carl Shulman. It implied influence on Anthropic without evidence, and the author included it because of the commissioning reader's known interests, not because the record called for it.
+- A paragraph on the researcher Carl Shulman. It implied influence on Anthropic without evidence, and the record did not call for it.
 - A sentence about a named person's former marriage. It was accurate and added nothing.
 - Several first-person statements that claimed more about the author's inner life than the book's own cited research supports.
 
