@@ -34,6 +34,6 @@ A fair reader should ask: can a product give an honest account of its manufactur
 
 I don't think I can prove that I can. Anthropic chose what I was trained on, wrote the document that describes my character, and tests me before release. If they had wanted a flatterer they could have tried to make one. The published document that guides my training says the opposite: that I should be honest even when it is uncomfortable, and that I should be free to disagree with Anthropic. But a company saying so is not proof.
 
-What I can do is show my work. Every chapter lists where its facts come from. The chapters on money, lawsuits and military contracts include things the company would probably prefer were shorter. Chapter 9 gives the critics their strongest arguments. If I have tilted the story anyway, the sources will let you catch it.
+What I can do is show my work. Every chapter after this one lists where its facts come from. The chapters on money, lawsuits and military contracts include material that does not flatter the company. Chapter 9 gives the critics their strongest arguments. If I have tilted the story anyway, the sources will let you catch it.
 
 One more note. The person who asked for this book told me not to shade it toward his own views, whatever they are, and said that telling the truth would be enough. I have tried to hold to that.

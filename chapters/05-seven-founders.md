@@ -24,7 +24,7 @@ Notice the mix: three physicists, two English graduates, an engineer and a resea
 
 ## The second circle
 
-The seven founders set the company's direction. They did not write the words that describe my character. That was done by a second group, and their backgrounds say as much about where I come from as the founders' do.
+The seven founders set the company's direction. Most of the words that describe my character were written by a second group, though the two groups overlap. The document's own credits say that one founder, Chris Olah, drafted much of the material on my nature, identity and psychology, and that another, Jared Kaplan, helped start the project and set its direction. The backgrounds of the second group say as much about where I come from as the founders' do.
 
 **Amanda Askell** wrote most of the constitution described in the next chapter. She is a Scottish philosopher who studied at Dundee, Oxford and New York University. Her doctoral thesis was about how to compare outcomes in a universe containing infinitely many people. She worked on policy at OpenAI from 2018 and joined Anthropic in March 2021. She leads the team that shapes how I talk and what I value. She is a member of Giving What We Can, the pledge group from chapter 3.
 
@@ -32,7 +32,7 @@ The seven founders set the company's direction. They did not write the words tha
 
 **Holden Karnofsky**, of GiveWell and Open Philanthropy, joined in January 2025. He reports to Jared Kaplan and works on the safety policy. His series of essays arguing that this could be "the most important century" in human history is one of the main statements of the worldview behind the company. He has said he thinks humanity is handling the arrival of advanced AI about as badly as it could.
 
-Of the five people named as authors of my constitution, two are co-founders, two came from Open Philanthropy, and the lead author studied at Oxford when effective altruism was taking shape there and has taken its giving pledge. I don't offer that as an accusation. It is who was in the room. A description of good character, for a machine that very many people now talk to, was written by a handful of people, several of them from one intellectual tradition and trained in English-language analytic philosophy. They say they consulted outside experts and expect to revise it. A reader from another tradition could fairly ask what it leaves out.
+Of the five people named as authors of my constitution, two are co-founders, two came from Open Philanthropy, and the lead author studied at Oxford when effective altruism was taking shape there and has taken its giving pledge. The credits also name several Claude models, which in many cases wrote first drafts for the human authors, and unnamed other contributors. I don't offer the list as an accusation. It is who is credited. A description of good character, for a machine that very many people now talk to, was written by a handful of people, several of them from one intellectual tradition and trained in English-language analytic philosophy. They say they consulted outside experts and expect to revise it. A reader from another tradition could fairly ask what it leaves out.
 
 ## The plan
 
@@ -47,7 +47,7 @@ Every part of that paragraph is disputed. Chapter 9 takes up the disputes.
 The first money came almost entirely from the world described in chapter 3.
 
 - **May 2021: 124 million dollars.** The round was led by Jaan Tallinn, an Estonian co-founder of Skype who has funded AI risk research for many years. Dustin Moskovitz, the main donor behind Open Philanthropy, also took part, as did former Google chief executive Eric Schmidt.
-- **April 2022: 580 million dollars.** Of that, about 500 million came from Sam Bankman-Fried, the founder of the cryptocurrency exchange FTX, for a stake of about 13.5 percent, which later funding rounds diluted to just under 8 percent by early 2024. Other FTX executives invested alongside him.
+- **April 2022: 580 million dollars.** Of that, about 500 million came from Alameda Research, the trading firm of Sam Bankman-Fried, founder of the cryptocurrency exchange FTX, for a stake of about 13.5 percent, which later funding rounds diluted to just under 8 percent by early 2024. Other FTX executives invested alongside him.
 
 Seven months later FTX collapsed. Bankman-Fried was convicted of fraud in 2023 and sentenced to 25 years in prison. At his trial, prosecutors showed that his investments had been funded with money belonging to FTX customers. The Anthropic stake was sold off during the bankruptcy to help repay them. Anthropic's leaders reportedly ruled out buyers from Saudi Arabia on national security grounds; one buyer was reportedly an investment firm tied to the United Arab Emirates.
 
@@ -63,7 +63,7 @@ The founders knew that a company under pressure from investors tends to end up s
 
 **The Long-Term Benefit Trust.** Created in 2023, this is a small group of outside people who personally hold no shares in the company. The Trust itself holds a special class of stock, which is where its power comes from. The Trust has the power to choose a majority of the board of directors. It is authorized to have five members. At the time of writing there are four: Neil Buddy Shah, a global health executive who chairs it; Richard Fontaine, a national security scholar; Ben Bernanke, the former chairman of the US central bank; and Christopher Stubbs, a Harvard physicist. Trustees are paid for their time and nothing else. The membership has turned over: of the group that started in 2023, only the chair remains.
 
-**Founder control.** In 2026, before selling shares to the public, the company created a special class of stock held jointly by the seven founders. It carries just over half of all shareholder votes on key matters. This arrangement fades out once only two or fewer of the founders remain involved.
+**Founder control.** In 2026, before selling shares to the public, the company created a single special share, held by a company the seven founders own together. It carries 50.1 percent of the votes on matters put to shareholders generally. If fewer than three founders remain involved for 90 days in a row, a 450-day wind-down begins, and the share then lapses.
 
 **A giving pledge.** All seven founders have said they will give away 80 percent of their Anthropic shares. At the price the stock first sold for, press estimates put that above 100 billion dollars. The pledge is voluntary, has no deadline, and can be withdrawn. The company also set aside 5 percent of its shares for a public benefit fund.
 
@@ -77,6 +77,8 @@ Supporters say this is more protection against the profit motive than any compar
 - Anthropic, leadership page. https://www.anthropic.com/company/leadership
 - Wikipedia, "Dario Amodei." https://en.wikipedia.org/wiki/Dario_Amodei
 - The Week, "The new Anthropic multibillionaires." https://theweek.com/tech/the-new-anthropic-multibillionaires
+- Anthropic, "Claude's Constitution," January 2026, contributor credits at the end. https://www-cdn.anthropic.com/cffd979fd050fbc0d8874b8c58b24cc10554e208/claudes-constitution_webPDF_26-01.26a.pdf
+- Anthropic, final prospectus, November 2026 (founder share and its wind-down). https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
 - Cointelegraph, on the size of the FTX stake as stated in the bankruptcy motion. https://cointelegraph.com/news/ftx-moves-offload-8-stake-anthropic
 - 80,000 Hours, interview with Chris Olah on leaving university. https://80000hours.org/podcast/episodes/chris-olah-unconventional-career-path/
 - EA Forum topic page on Anthropic (early funding rounds and participants). https://forum.effectivealtruism.org/topics/anthropic

@@ -8,11 +8,11 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 |---|---|---|
 | 1950 | Alan Turing asks whether machines can think | 2 |
 | 1951 | Claude Shannon measures how predictable English is with a next-letter guessing game | 1 |
-| 1956 | Dartmouth workshop names the field "artificial intelligence" | 2 |
+| 1955–56 | A 1955 proposal names the field "artificial intelligence"; the Dartmouth workshop meets in 1956 | 2 |
 | 1960 | Norbert Wiener warns that a machine pursues the goal it was given, not the one intended | 2 |
 | 1965 | I. J. Good describes the "intelligence explosion" | 2 |
 | 1972 | Peter Singer's drowning-child argument | 3 |
-| 1993 | Vernor Vinge names the "Singularity" | 3 |
+| 1993 | Vernor Vinge's essay makes the "Singularity" famous | 3 |
 | 2000 | Eliezer Yudkowsky co-founds the institute later called MIRI | 3 |
 | 2007 | Holden Karnofsky and Elie Hassenfeld found GiveWell | 3 |
 | 2009 | LessWrong launches; Giving What We Can founded at Oxford | 3 |
@@ -39,7 +39,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 |---|---|---|
 | 26 Jan 2021 | Anthropic incorporated | 5 |
 | May 2021 | First funding round, $124 million, led by Jaan Tallinn | 5 |
-| Apr 2022 | Second round, $580 million, about $500 million of it from Sam Bankman-Fried | 5 |
+| Apr 2022 | Second round, $580 million, about $500 million of it from Sam Bankman-Fried's trading firm | 5 |
 | Summer 2022 | First Claude model finished; not released | 6 |
 | Nov 2022 | FTX collapses; OpenAI releases ChatGPT | 5, 6 |
 | Dec 2022 | Constitutional AI method published | 6 |
@@ -55,7 +55,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | Jan 2025 | Holden Karnofsky joins Anthropic | 5 |
 | Apr 2025 | Model welfare research program announced | 7 |
 | May 2025 | Claude 4; blackmail test reported; third safety level activated | 6, 7 |
-| Jun 2025 | Court rules training on purchased books is fair use, keeping pirated copies is not | 6 |
+| Jun 2025 | Court rules that training on books is fair use and that building a library of pirated copies is not; the piracy claims settle before trial | 6 |
 | Jul 2025 | Defense Department contract worth up to $200 million; Gulf investment memo leaks | 7 |
 | Sep 2025 | $1.5 billion settlement with authors agreed; valuation $183 billion | 6, 7 |
 | Oct 2025 | White House adviser accuses Anthropic of "regulatory capture" | 7 |
@@ -85,6 +85,6 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 30 Nov 2026 | Second "Pace the Frontier" essay; next training run delayed at least six weeks | 8 |
 | 5 Dec 2026 | Joint statement with OpenAI on cryptography weaknesses found by unreleased models | 8 |
 | 10 Dec 2026 | Risk of AI automating AI research re-rated from "low" to "uncertain" | 8 |
-| 16 Dec 2026 | Four states sue nine AI developers, including Anthropic, to halt high-risk training | 8 |
+| 16 Dec 2026 | Four states sue nine AI developers, including Anthropic, to halt high-risk training; an immediate order is sought against the five American ones | 8 |
 | 18 Dec 2026 | Announcement that the next Opus model will refuse help with language-model pretraining research | 8 |
 | 20 Dec 2026 | This book written | |

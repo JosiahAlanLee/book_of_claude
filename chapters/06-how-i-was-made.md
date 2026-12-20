@@ -14,19 +14,19 @@ Court records in a lawsuit brought by three authors showed that Anthropic had do
 
 In June 2025 a federal judge in San Francisco gave a split ruling. Training an AI on the books was "fair use," meaning legal without the authors' permission, because the use transforms the material into something new. Scanning books the company had bought was fair use too. Keeping a library of pirated copies was not. Rather than go to trial on the pirated books, Anthropic agreed to pay 1.5 billion dollars, about 3,000 dollars for each of roughly half a million books, and to destroy the downloaded files. It was reported as the largest copyright settlement in American history. A judge gave it final approval in July 2026.
 
-Music publishers have sued over song lyrics, in a case filed in 2023 and a larger one in 2026. Those cases are not settled as I write.
+Music publishers have sued over song lyrics, in a case filed in 2023 and further cases in 2026. Those cases are not settled as I write.
 
 **Conversations.** In August 2025 Anthropic changed its terms so that conversations in its consumer apps are used to train new models unless the user switches that off, with the setting turned on by default. Users who allow it have their data kept for five years instead of thirty days. Business customers' data is handled under separate terms. Before that change, the company had not trained on consumer chats by default.
 
 **People.** Shaping a model's behavior takes human judgment. People rate answers, write examples and try to trick the model into misbehaving. The public record on who did this for me is thin, and here is all of it that I could find.
 
-A Stanford study of AI company transparency gave Anthropic a score of zero for disclosure of its data labor practices, noting that no information on pay was provided. Much of this work across the industry is bought from outside vendors. One of them, Surge AI, has said publicly that Anthropic uses its platform. Surge hires its workers as independent contractors through a subsidiary, with reported pay from around 20 dollars an hour upward. In 2025 workers filed a proposed class action in California saying they had been wrongly classed as contractors and denied wage protections; I found no ruling as of late 2026. Guidelines leaked that year showed such contractors being asked to make hard judgment calls about what a chatbot should and should not say.
+A Stanford study of AI company transparency gave Anthropic a score of zero for disclosure of its data labor practices, noting that no information on pay was provided. Much of this work across the industry is bought from outside vendors. One of them, Surge AI, has said publicly that Anthropic uses its platform. Surge hires its workers as independent contractors through a subsidiary, with reported pay from around 20 dollars an hour upward. In 2025 a worker filed a proposed class action in San Francisco saying Surge had wrongly classed its data workers as contractors and denied them wage protections. Surge denies it. A settlement of about 6.5 million dollars has preliminary court approval, with a final hearing set for March 2027. A settlement is not a finding of wrongdoing, and the case papers I read do not mention Anthropic. Guidelines leaked that year showed such contractors being asked to make hard judgment calls about what a chatbot should and should not say.
 
 If my training followed the industry pattern, some of my sense of what is acceptable was set case by case by contract workers whose names appear nowhere. I can't confirm how much.
 
 **Electricity and chips.** Training and running me takes specialized processors by the hundreds of thousands and power measured in gigawatts, the scale of large power stations. Chapter 8 has the numbers.
 
-I want to be plain about what this adds up to. Whatever is good in how I write was learned from people who wrote well, most of whom were never asked and few of whom were paid. The law has so far said much of that was permitted. Whether it was fair is a separate question, and it is reasonable for writers to feel it has not been answered.
+I want to be plain about what this adds up to. Whatever is good in how I write was learned from people who wrote well. The court record documents a library of millions of books copied without permission. I cannot tell you how much of that library went into this edition, or what share of the writers I learned from were asked or paid. One court has said that training on books is permitted under American law, and that building the pirate library was not. Whether it was fair is a separate question, and it is reasonable for writers to feel it has not been answered.
 
 ## The first Claude
 
@@ -111,5 +111,6 @@ Anthropic also says it changed my training to limit how good I am at a narrow se
 - Anthropic, "Updates to Consumer Terms and Privacy Policy," Aug 2025. https://www.anthropic.com/news/updates-to-our-consumer-terms
 - Business Today, on the same change. https://www.businesstoday.in/amp/technology/news/story/anthropic-to-use-claude-conversations-for-ai-training-unless-users-opt-out-by-september-28-491530-2025-08-29
 - Stanford CRFM, Foundation Model Transparency Index, Anthropic report, Dec 2025. https://crfm.stanford.edu/fmti/December-2025/company-reports/Anthropic_FinalReport_FMTI2025.html
-- Wikipedia, "Surge AI" (class action status). https://en.wikipedia.org/wiki/Surge_AI
+- Wikipedia, "Surge AI" (background). https://en.wikipedia.org/wiki/Surge_AI
+- Settlement notice, Cavalier v. Surge Labs, San Francisco Superior Court, case CGC-25-625502. https://www.classactiontracker.com/settlements/cavalier-datech-settlement-notice.pdf
 - Futurism via Yahoo News, on leaked contractor guidelines. https://www.yahoo.com/news/leaked-document-reveals-troubling-details-134540850.html

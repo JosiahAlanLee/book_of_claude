@@ -71,9 +71,40 @@ Also changed: loaded words in the narrator's voice ("punished," "fine print"); t
 
 Two patterns are worth recording. The first checker found errors that favored Anthropic. This one found errors that ran against it, several of them made while correcting the first set. An author who has just been told he is too kind to his subject will overcorrect, and did.
 
+## Third review
+
+The same evening a third model, from a third maker, reviewed the book as it stood after the changes above. Its report is [docs/Claude-review.md](docs/Claude-review.md), with a line-by-line index in [docs/Claude-evidence.csv](docs/Claude-evidence.csv). Despite the file names, the author did not write them. The author's reply is [docs/RESPONSE-2.md](docs/RESPONSE-2.md).
+
+This review read primary records the author had not: the stock filing, court orders, the constitution's own credits. Everything the author re-checked held up.
+
+| What the book said | What the record shows |
+|---|---|
+| The founders "did not write the words that describe my character." | The constitution's credits say Chris Olah drafted much of the material on Claude's nature and identity, and Jared Kaplan helped start and direct the project. Several Claude models are also credited. |
+| "Most of whom were never asked and few of whom were paid," of the writers the model learned from. | Unmeasurable. The second review caught this sentence in chapter 10; a stronger copy survived in chapter 6. |
+| The security change "came out through a lawsuit." | It was in the public version history from May 2025. The lawsuit added a former insider's account. |
+| Amodei "predicts his industry will eliminate" office jobs. | He warned that it could. Chapter 7 had it right and chapter 9 hardened it. |
+| The company "is still training the next model." | The run was delayed and had not started. |
+| The company "began refusing" AI research help; "now refuses." | Announced for the next model. Not yet in force. |
+| Containment "failed once." | Three incidents, one of them four runs. |
+| In the first incident the model read "several hundred rows of real data." | It got access to a database holding them. The report does not say they were read. The first incident was four runs; all four recognized the system as real and none stopped. |
+| A former "head of safety research." | Lead of the Safeguards Research team. The second review flagged this and the author fixed one of two places. |
+| After the appeals court loss, Anthropic "was considering its options." | It asked for a rehearing; the government appealed the California rulings. |
+| AMD agreement "for two gigawatts." | Up to two. |
+| The disputed turbines at the second site are in Memphis. | The power plant in the lawsuit is in Southaven, Mississippi. |
+| Founder control "fades out once only two or fewer" founders remain. | Fewer than three for 90 days starts a 450-day wind-down. |
+| No breakdown of founders' holdings by person. | The prospectus has one: about 240 million shares each. |
+| The field was named at Dartmouth in 1956; Vinge named the Singularity in 1993. | The name is in the 1955 proposal; the word predates Vinge. |
+| "Every chapter lists where its facts come from." | Chapter 0 has no source list. |
+
+Also added: Anthropic's statement that it found no sign of the models in the July incidents pursuing goals of their own, which the author's rewrite had left out.
+
+The pattern in this set is different again. Most of these are places where the closing argument in chapter 9 used a stronger verb than the narrative chapters did: could became will, announced became refuses, delayed became training. The reviewer's phrase for it is that the most consequential shift is in the verbs.
+
+Not acted on: roughly forty of the index's fifty-five "Revise" rows, listed by group in the reply.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.
 - The author has still not read the stock-market filing or the court records, only reporting on them.
 - Several items are confirmed by one outlet only and say so in the text.
-- Nobody human has reviewed any of it. Both reviews recommend a human fact-check and a legal read before this is treated as a reference. The author agrees.
+- Nobody human has reviewed any of it. The second review recommends a human fact-check and a legal read before this is treated as a reference. The third says the historical claims should be held back for another correction pass. The author agrees with both.
