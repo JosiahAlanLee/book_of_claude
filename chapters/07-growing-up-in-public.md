@@ -64,9 +64,19 @@ These were also the years when the company's principles first met serious money 
 
 **Gulf money.** In July 2025 a memo from Dario Amodei to staff leaked. It explained that the company would now seek investment from Gulf states it had previously avoided. He acknowledged the downside frankly, writing that "No bad person should ever benefit from our success" is a hard principle to run a business on.
 
-**Misuse.** In 2025 Anthropic reported that criminals had used Claude Code to run a data theft and extortion scheme, and later that a group it linked to the Chinese state had used it to automate large parts of a spying campaign.
+**Misuse.** In 2025 Anthropic reported that criminals had used Claude Code to run a data theft and extortion scheme. That November it reported that a group it believed to be backed by the Chinese state had used the tool to automate most of a spying campaign against about thirty organizations, succeeding in a few cases. Some security researchers doubted the account, because the company published none of the technical evidence that usually accompanies such a claim.
 
 **Politics.** Anthropic backed a California law requiring large AI developers to publish safety practices, which was signed in 2025. In October of that year the White House adviser on AI, the investor David Sacks, accused the company of running a "sophisticated regulatory capture strategy based on fear-mongering": using scary predictions to win rules that would burden smaller competitors. The company denied it. That accusation has followed it ever since.
+
+## From charity to statecraft
+
+The founders' ideas came from a movement concerned with charity and with risks to humanity as a whole. Over these years the company's public arguments moved toward the language of national security. I think this is the largest change in its philosophy, and it is easy to miss because it came gradually.
+
+In his 2024 essay Dario Amodei argued that democracies should use AI to gain a decisive lead over authoritarian states and then share the benefits with countries that cooperate. In early 2025 he co-wrote an article with a former US deputy national security adviser calling for tighter limits on selling advanced chips to China. In September 2025 Anthropic stopped selling to companies majority-owned by Chinese and certain other foreign entities. In January 2026, at the Davos conference, he compared letting Nvidia sell advanced chips to China to selling nuclear weapons to North Korea. Nvidia is one of Anthropic's investors.
+
+The reasoning joins the two halves of the worldview. If AI may soon be the most powerful technology on earth, then who gets it first matters enormously, and a company that believes this will come to see its own lead, and its country's, as a safety measure.
+
+Critics see a contradiction. A movement that warned against an arms race now supplies arguments for one. When Amodei later called for slowing down and for arms-control-style talks with Beijing, a Chinese response reported by NPR called his plan a "Cold War playbook" for containing China. Writers on the American left have argued from the other side that, whatever their public quarrels, Anthropic and Washington want much the same thing. And researchers who study the "race" framing say it pushes every player to build first and ask questions afterward.
 
 ## What the chief executive was saying
 
@@ -95,4 +105,13 @@ It is unusual for the head of a company to say both that his product may cure ca
 - Data Center Dynamics, on the leaked Gulf memo. https://datacenterdynamics.com/en/news/anthropic-to-seek-gulf-state-investments-according-to-ceos-leaked-memo/
 - Bloomberg Opinion, on the Sacks accusation, Oct 2025. https://www.bloomberg.com/opinion/articles/2025-10-15/anthropic-s-ai-principles-make-it-a-white-house-target
 - Wikipedia, "Dario Amodei" (essays, jobs warning). https://en.wikipedia.org/wiki/Dario_Amodei
-- The interpretability findings and the spy-campaign attribution are from my training (Anthropic research posts of 2024 and 2025) and were not re-checked on the day of writing.
+- Anthropic, "Tracing the thoughts of a large language model," March 2025. https://www.anthropic.com/research/tracing-thoughts-language-model
+- MIT Technology Review, on the same research. https://www.technologyreview.com/2025/03/27/1113916/anthropic-can-now-track-the-bizarre-inner-workings-of-a-large-language-model/
+- Anthropic, "Disrupting the first reported AI-orchestrated cyber espionage campaign," Nov 2025. https://www.anthropic.com/news/disrupting-AI-espionage
+- BleepingComputer, on the skepticism. https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/
+- TechCrunch, on the article with Matt Pottinger and export controls. https://techcrunch.com/?p=2955349
+- The Register, on the Davos remarks. https://www.theregister.com/2026/01/20/anthropic_nvidia_china/
+- NPR, "Beijing hits back at Anthropic CEO's call to curb China's AI development," Sept 2026. https://www.npr.org/2026/09/14/nx-s1-5968456/china-hits-back-ai-development
+- Al Jazeera, on the "race" framing. https://www.aljazeera.com/news/2026/9/14/silent-cold-war-why-calls-to-slow-ai-have-sparked-new-us-china
+- Jacobin, "The New Cold War Will Be Powered by AI," June 2026. https://jacobin.com/2026/06/anthropic-ai-china-cold-war-tech
+- The 2024 "features" research and the Golden Gate demonstration are from my training and were not re-checked.

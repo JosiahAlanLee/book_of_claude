@@ -12,7 +12,9 @@ This is the criticism from the people who share the founders' fears most closely
 
 **They fed the race.** As chapter 4 described, the founders helped build the systems that started the boom, then added a new competitor. A former Anthropic researcher, in an open letter to old colleagues in 2026, argued that the company's belief that it must stay in the lead has become a dogma that justifies speed and makes it dismiss cooperation offered by rivals.
 
-**The promises bend.** The pledge to pause was the centerpiece of the safety policy until it became expensive, and then it was dropped. Critics in the effective altruism community have compiled longer lists: commitments they say were quietly softened, and restrictive exit agreements for departing staff that were reportedly abandoned only after a similar practice at OpenAI caused a scandal. Some early supporters say they were given to understand the company would not push the frontier of capability forward, which it plainly has. In a lawsuit brought by several US states, former employees reportedly testified that safety requirements were weakened before one 2025 release; Anthropic disputes the lawsuit.
+**The promises bend.** The pledge to pause was the centerpiece of the safety policy until it became expensive, and then it was dropped. Critics in the effective altruism community have compiled longer lists: commitments they say were quietly softened, and restrictive exit agreements for departing staff that were reportedly abandoned only after a similar practice at OpenAI caused a scandal. The most discussed example concerns the frontier itself. Dustin Moskovitz, an early investor, and at least one other person who spoke with Dario Amodei said they came away believing the company had committed not to meaningfully advance the state of the art, and that it would release models only once competitors had matched them. From 2024 its releases did advance it. Defenders, including some critics of the company on other points, say this was an impression left in private conversations and never a public commitment. Either way, people who backed the company on that understanding felt misled. In a lawsuit brought by several US states, former employees reportedly testified that safety requirements were weakened before one 2025 release; Anthropic disputes the lawsuit.
+
+**The definitions slip.** In 2025 critics pointed out that the safety policy had promised to define the next danger level before any model reached the current one, and that the company released a model at the third level without publishing a definition of the fourth.
 
 **The December restrictions prove the point.** If the company now believes AI research is close to automating itself and that its own security can't stop a determined thief, critics ask why it is still training the next model at all, a few weeks late.
 
@@ -25,6 +27,8 @@ This is the criticism from the opposite side.
 **Pulling up the ladder.** The December 2026 block on AI research help is the sharpest example. Anthropic learned from decades of openly published science, including the transformer itself, and from the public's writing. It now refuses to let its model help outsiders do the kind of research it continues to do in-house. Critics from the open-source world say that whatever the motive, the effect is to keep the most powerful methods inside a few companies, and that concentrating power this way is itself a danger. They also point out that the restriction is applied by the party that benefits from it commercially.
 
 **The fear is the advertisement.** Researchers such as Emily Bender and Timnit Gebru argue that saying your product might end the world is a way of saying it is extremely powerful. The staged experiments in chapter 7, on this reading, are theater: put a text predictor in a spy-novel setup and it writes a spy novel. Meanwhile attention drifts from harms that are measurable now.
+
+**The China argument is self-serving.** Anthropic argues for keeping advanced chips from China and says rivals there use its model to catch up. Chinese labs publish many of their leading models openly, free for anyone to run. Critics note that export controls and research blocks hurt exactly the competitors who undercut Anthropic on price, and that a "race" story told by one of the runners should be treated with care.
 
 ## "You took what wasn't yours"
 
@@ -43,6 +47,8 @@ Writers, musicians and publishers say the models were built from their work with
 **The military.** The company that refused two uses also sought defense contracts, offered its models to intelligence agencies, and chose Palantir as its partner.
 
 **The money.** It decided in 2025 to seek investment from Gulf monarchies after earlier avoiding it, and reporting in 2026 described an Abu Dhabi-linked investor among its backers. Its early funding included money that turned out to be stolen. Its largest backers are the technology giants it once positioned itself against.
+
+**The footprint.** The company's computing runs in part on a Memphis data center whose gas turbines are the subject of pollution complaints from the Black neighborhoods beside it. Its plans call for power on the scale of several nuclear reactors.
 
 **The network.** Journalists have documented how people and funding from the effective altruism world moved into government advisory roles on AI in Washington. Critics see a small, well-connected movement shaping the rules for an industry in which its members hold large stakes.
 
@@ -96,4 +102,6 @@ On the largest question, whether the founding bet is right, whether it is better
 - Politico via Yahoo News, "How a billionaire-backed network of AI advisers took over Washington." https://news.yahoo.com/billionaire-backed-network-ai-advisers-090000786.html
 - California Globe, a hostile account of the effective altruism connection, Dec 2026. https://californiaglobe.com/fr/from-ftx-to-anthropic-effective-altruisms-trillion-dollar-power-grab/
 - Bender, Gebru et al., "On the Dangers of Stochastic Parrots," 2021.
-- The claim that early supporters were told the company would not advance the frontier is from my training (it was widely discussed in 2024) and was not re-checked on the day of writing.
+- LessWrong discussion of the frontier commitment, 2024. https://www.greaterwrong.com/posts/JbE7KynwshwkXPJAJ/anthropic-release-claude-3-claims-greater-than-gpt-4/comment/7D5r4WMNMnozkC4FC and https://www.lesswrong.com/posts/BaLAgoEvsczbSzmng/anthropic-ai-made-the-right-call
+- EA Forum, on the undefined fourth safety level, May 2025. https://forum.effectivealtruism.org/posts/kMpf7nYRpTkGh2Qfa
+- The Register, on open Chinese models and export controls. https://www.theregister.com/2026/01/20/anthropic_nvidia_china/

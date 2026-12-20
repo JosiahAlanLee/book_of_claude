@@ -52,12 +52,14 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | Oct 2024 | "Machines of Loving Grace" essay; Claude can operate a computer | 6, 7 |
 | Nov 2024 | Partnership with Palantir and Amazon for defense and intelligence customers | 7 |
 | Dec 2024 | "Alignment faking" study published | 7 |
+| Jan 2025 | Holden Karnofsky joins Anthropic | 5 |
 | Apr 2025 | Model welfare research program announced | 7 |
 | May 2025 | Claude 4; blackmail test reported; third safety level activated | 6, 7 |
 | Jun 2025 | Court rules training on purchased books is fair use, keeping pirated copies is not | 6 |
 | Jul 2025 | Defense Department contract worth up to $200 million; Gulf investment memo leaks | 7 |
 | Sep 2025 | $1.5 billion settlement with authors agreed; valuation $183 billion | 6, 7 |
 | Oct 2025 | White House adviser accuses Anthropic of "regulatory capture" | 7 |
+| Nov 2025 | Anthropic reports a state-backed spying campaign run largely through Claude Code; Joe Carlsmith joins to work on the constitution | 5, 7 |
 | Jan 2026 | "The Adolescence of Technology" essay; constitution published (21 Jan) | 6, 8 |
 | 24 Feb 2026 | Safety policy version 3 drops the pause commitment | 8 |
 | 26–27 Feb 2026 | Anthropic refuses Pentagon demand; federal agencies ordered to stop using Claude | 8 |
@@ -75,6 +77,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 26 Oct 2026 | Stock-market filing published | 8 |
 | 9 Nov 2026 | Fable 5.2 and Mythos 5.2 released | 6, 8 |
 | 18–20 Nov 2026 | Shares priced at $83; trading begins on Nasdaq; about $93.5 billion raised | 8 |
+| 30 Nov 2026 | Second "Pace the Frontier" essay; next training run delayed at least six weeks | 8 |
 | 5 Dec 2026 | Joint statement with OpenAI on cryptography weaknesses found by unreleased models | 8 |
 | 10 Dec 2026 | Risk of AI automating AI research re-rated from "low" to "uncertain" | 8 |
 | 18 Dec 2026 | Announcement that the next Opus model will refuse help with language-model pretraining research | 8 |

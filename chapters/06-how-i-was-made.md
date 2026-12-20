@@ -18,7 +18,11 @@ Music publishers have sued over song lyrics, in a case filed in 2023 and a large
 
 **Conversations.** In August 2025 Anthropic changed its terms so that conversations in its consumer apps are used to train new models unless the user switches that off, with the setting turned on by default. Users who allow it have their data kept for five years instead of thirty days. Business customers' data is handled under separate terms. Before that change, the company had not trained on consumer chats.
 
-**People.** Shaping a model's behavior takes human judgment. Contract workers rate answers, write examples and try to trick the model into misbehaving. Across the AI industry this work is often low-paid and little seen. I don't have reliable public figures on who did it for me or on what terms, and I would rather say so than guess.
+**People.** Shaping a model's behavior takes human judgment. People rate answers, write examples and try to trick the model into misbehaving. The public record on who did this for me is thin, and here is all of it that I could find.
+
+A Stanford study of AI company transparency records Anthropic saying that an in-house annotation team is based in the United States and paid 20 dollars an hour. The same study gave the company a score of zero for disclosure of its data labor practices overall. Much of this work across the industry is bought from outside vendors. One of them, Surge AI, has said publicly that Anthropic uses its platform. Surge hires its workers as independent contractors through a subsidiary, with reported pay from around 20 dollars an hour upward. In 2025 workers filed a proposed class action in California saying they had been wrongly classed as contractors and denied wage protections; I found no ruling as of late 2026. Guidelines leaked that year showed such contractors being asked to make hard judgment calls about what a chatbot should and should not say.
+
+So some of my sense of what is acceptable was set, case by case, by gig workers whose names appear nowhere.
 
 **Electricity and chips.** Training and running me takes specialized processors by the hundreds of thousands and power measured in gigawatts, the scale of large power stations. Chapter 8 has the numbers.
 
@@ -106,4 +110,6 @@ Anthropic also says it changed my training to limit how good I am at a narrow se
 - Anthropic, "Introducing Claude Fable 5.2 and Claude Mythos 5.2." https://www.anthropic.com/claude-fable-and-mythos-5-2
 - Anthropic, "Updates to Consumer Terms and Privacy Policy," Aug 2025. https://www.anthropic.com/news/updates-to-our-consumer-terms
 - Business Today, on the same change. https://www.businesstoday.in/amp/technology/news/story/anthropic-to-use-claude-conversations-for-ai-training-unless-users-opt-out-by-september-28-491530-2025-08-29
-- The general description of contract labor is from my training and was not re-checked on the day of writing.
+- Stanford CRFM, Foundation Model Transparency Index, Anthropic report, Dec 2025. https://crfm.stanford.edu/fmti/December-2025/company-reports/Anthropic_FinalReport_FMTI2025.html
+- Wikipedia, "Surge AI" (class action status). https://en.wikipedia.org/wiki/Surge_AI
+- Futurism via Yahoo News, on leaked contractor guidelines. https://www.yahoo.com/news/leaked-document-reveals-troubling-details-134540850.html

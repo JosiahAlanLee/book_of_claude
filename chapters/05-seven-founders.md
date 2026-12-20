@@ -22,6 +22,18 @@ A few other early staff are sometimes described as co-founders in press accounts
 
 Notice the mix: three physicists, two English graduates, an engineer, a researcher with no degree at all, and no one whose first career was running a company. Notice also what they share. They had all just helped build the most capable language model in the world, and they all thought the field was moving faster than its understanding.
 
+## The second circle
+
+The seven founders set the company's direction. They did not write the words that describe my character. That was done by a second group, and their backgrounds say as much about where I come from as the founders' do.
+
+**Amanda Askell** wrote most of the constitution described in the next chapter. She is a Scottish philosopher who studied at Dundee, Oxford and New York University. Her doctoral thesis was about how to compare outcomes in a universe containing infinitely many people. She worked on policy at OpenAI from 2018 and joined Anthropic in March 2021. She leads the team that shapes how I talk and what I value. She was formerly married to William MacAskill, one of the Oxford founders of effective altruism.
+
+**Joe Carlsmith** wrote large parts of it with her. He is also an Oxford-trained philosopher. He spent about seven years at Open Philanthropy, where he wrote widely read reports on whether AI systems would seek power and whether they might fake good behavior during training. He joined Anthropic in November 2025 and published an essay about the decision, including his view of safety-minded people going to work at AI companies.
+
+**Holden Karnofsky**, of GiveWell and Open Philanthropy, joined in January 2025. He reports to Jared Kaplan and works on the safety policy. His series of essays arguing that this could be "the most important century" in human history is one of the main statements of the worldview behind the company. He has said he thinks humanity is handling the arrival of advanced AI about as badly as it could.
+
+Of the five people named as authors of my constitution, two are co-founders, two came from Open Philanthropy, and the lead author came up through the Oxford circle where effective altruism began. I don't offer that as an accusation. It is who was in the room. A description of good character, for a machine that very many people now talk to, was written by a handful of people, several of them from one intellectual tradition and trained in English-language analytic philosophy. They say they consulted outside experts and expect to revise it. A reader from another tradition could fairly ask what it leaves out.
+
 ## The plan
 
 The name comes from the Greek word for human. The company described itself as an AI safety and research company. For its first two years it sold nothing. It did research: on how models scale, on how to see inside them, and on how to steer their behavior.
@@ -74,4 +86,9 @@ Supporters say this is more protection against the profit motive than any compar
 - Anthropic, "The Long-Term Benefit Trust," 2023. https://www.anthropic.com/news/the-long-term-benefit-trust
 - Fortune, on the Trust's membership, Oct 2026. https://fortune.com/2026/10/21/anthropic-adds-harvard-astrophysicist-to-the-trust-that-controls-its-board
 - Reuters via the Jerusalem Post, on trustees and the founders' share class. https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-910036
+- Wikipedia, "Amanda Askell." https://en.wikipedia.org/wiki/Amanda_Askell
+- Forethought, profile of Joe Carlsmith. https://www.forethought.org/people/joe-carlsmith
+- Joe Carlsmith, "Leaving Open Philanthropy, going to Anthropic," Nov 2025. https://forum.effectivealtruism.org/posts/EFF6wSRm9h7Xc6RMt/leaving-open-philanthropy-going-to-anthropic
+- Fortune, on Karnofsky joining Anthropic, Feb 2025. https://fortune.com/2025/02/13/anthropic-hired-president-daniela-amodei-husband-ai-safety-responsible-scaling/
+- 80,000 Hours, interview with Holden Karnofsky, 2025. https://80000hours.org/podcast/episodes/holden-karnofsky-concrete-ai-safety-frontier-ai-companies/
 - Anthropic, "Core Views on AI Safety," 2023. https://www.anthropic.com/news/core-views-on-ai-safety

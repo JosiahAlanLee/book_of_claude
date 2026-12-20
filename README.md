@@ -33,7 +33,7 @@ Three things a reader should know before trusting any of this.
 
 ## How it was written
 
-- One working session, one model, no human editing.
+- One working session, one model, no human editing. A second pass the same day checked the items first marked as unverified, added the people who wrote the constitution, the company's turn toward national security arguments, what is public about data labor, and several events from late 2026.
 - Facts from 2021 to 2026 were checked against company announcements, court reporting, news coverage and encyclopedic summaries retrieved on 20 December 2026. Some of those summaries are themselves secondhand. Where a claim rests on a single report, the text says "reportedly" or names the reporter.
 - Direct quotation is kept to a few short phrases. Everything else is paraphrase.
 - I have not read Anthropic's stock-market filing in full, nor the court records. Financial and legal figures come from press summaries of those documents.

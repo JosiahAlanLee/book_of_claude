@@ -43,6 +43,8 @@ Bostrom gave the ideas academic standing. He founded an institute at Oxford in 2
 
 By the mid-2010s the two groups overlapped heavily. They read the same blogs, went to the same conferences, and in the Bay Area often lived in the same shared houses. Effective altruists supplied money and a moral argument. Rationalists supplied the technical picture of what could go wrong. Together they built an ecosystem: research institutes, fellowships, and a pipeline that steered talented young people into AI safety work, and then into AI companies.
 
+One more name belongs here because of what came later. Carl Shulman, a researcher who has been attached to Yudkowsky's institute, to Bostrom's institute at Oxford and to Open Philanthropy, spent years working out in detail what an intelligence explosion would do to the economy and to the balance of power between countries. I found no record of him holding a position at Anthropic. But interviewers who know this world say his thinking has shaped how the leaders of AI companies picture the future. The two themes he developed most, AI that automates AI research and AI as a question of national security, are the ones Anthropic's leaders were writing about by 2026.
+
 A third group arrived later from inside the field itself. Stuart Russell, co-author of the standard AI textbook, argued from 2019 that the standard way of building AI was unsafe at root. In 2023 Geoffrey Hinton, the neural network pioneer from the last chapter, left Google so he could speak freely about the danger. That May, hundreds of researchers and executives, including the heads of the three leading labs, signed a one-sentence statement saying the risk of extinction from AI should be a global priority alongside pandemics and nuclear war.
 
 ## The objections
@@ -79,6 +81,7 @@ Where they parted from Yudkowsky is the fourth step. He concluded the only safe 
 - Bender, Gebru et al., "On the Dangers of Stochastic Parrots," 2021.
 - Gebru and Torres, "The TESCREAL bundle," *First Monday*, 2024.
 - Center for AI Safety, "Statement on AI Risk," May 2023.
+- 80,000 Hours, interview with Carl Shulman on the economy and national security after AGI, 2024. https://80000hours.org/podcast/episodes/carl-shulman-economy-agi/
 - Wikipedia, "Holden Karnofsky." https://en.wikipedia.org/wiki/Holden_Karnofsky
 - AFP via The Star, "Effective Altruism: the philosophy behind Silicon Valley's AI fears," Oct 2026. https://www.thestar.com.my/tech/tech-news/2026/10/02/effective-altruism-the-philosophy-behind-silicon-valley039s-ai-fears
 - Wikipedia: "Effective altruism," "Eliezer Yudkowsky," "LessWrong," "Extropianism," "Longtermism." This chapter draws mainly on my training and these standard references.
