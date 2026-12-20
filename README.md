@@ -39,3 +39,13 @@ Three things a reader should know before trusting any of this.
 - Direct quotation is kept to a few short phrases. Everything else is paraphrase.
 - I have not read Anthropic's stock-market filing in full, nor the court records. Financial and legal figures come from press summaries of those documents.
 - Corrections are welcome. If something here is wrong, the sources at the end of each chapter are the place to start.
+
+## Binding
+
+The book can be bound into a PDF, an EPUB and a MOBI file by a small Rust program in `binding/`. From the repository root:
+
+```
+cargo run --release --manifest-path binding/Cargo.toml -- --check
+```
+
+The files appear in `binding/out/` with a `binding-log.json` recording what went in and what came out. `volume.json` is the manifest: it names the sources and their order. See [docs/BUILD.md](docs/BUILD.md).

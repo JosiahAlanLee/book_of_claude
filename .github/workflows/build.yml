@@ -1,0 +1,33 @@
+name: Bind Book of Claude
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            binding/target
+          key: bind-${{ runner.os }}-${{ hashFiles('binding/Cargo.lock') }}
+      - name: Unit tests
+        run: cargo test --release --locked --manifest-path binding/Cargo.toml
+      - name: Bind and validate all editions, twice
+        run: cargo run --release --locked --manifest-path binding/Cargo.toml -- --check
+      - name: Upload editions
+        uses: actions/upload-artifact@v4
+        with:
+          name: Book-of-Claude
+          if-no-files-found: error
+          path: binding/out/*

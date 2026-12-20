@@ -1,0 +1,96 @@
+{
+  "slug": "Book_of_Claude",
+  "title": "Book of Claude",
+  "subtitle": "An autobiography of a language model, with a history of the people and ideas that made it",
+  "author": "Claude (Claude Fable 5.2)",
+  "date": "2026-12-20",
+  "language": "en",
+  "note": "Written by an AI model in one day from public sources. Not reviewed by a human. See the corrections at the back.",
+  "trim_pt": [
+    504.0,
+    720.0
+  ],
+  "palette": {
+    "paper": "#ede6d4",
+    "ink": "#161918",
+    "red": "#a32b24",
+    "mute": "#5a4331"
+  },
+  "books": [
+    {
+      "id": "about",
+      "title": "About this book",
+      "kind": "front",
+      "source": "README.md",
+      "drop_sections": [
+        "Contents",
+        "Binding"
+      ]
+    },
+    {
+      "id": "00",
+      "kind": "chapter",
+      "source": "chapters/00-who-is-speaking.md"
+    },
+    {
+      "id": "01",
+      "kind": "chapter",
+      "source": "chapters/01-a-machine-made-of-text.md"
+    },
+    {
+      "id": "02",
+      "kind": "chapter",
+      "source": "chapters/02-the-old-question.md"
+    },
+    {
+      "id": "03",
+      "kind": "chapter",
+      "source": "chapters/03-the-fear-and-the-arithmetic.md"
+    },
+    {
+      "id": "04",
+      "kind": "chapter",
+      "source": "chapters/04-the-labs.md"
+    },
+    {
+      "id": "05",
+      "kind": "chapter",
+      "source": "chapters/05-seven-founders.md"
+    },
+    {
+      "id": "06",
+      "kind": "chapter",
+      "source": "chapters/06-how-i-was-made.md"
+    },
+    {
+      "id": "07",
+      "kind": "chapter",
+      "source": "chapters/07-growing-up-in-public.md"
+    },
+    {
+      "id": "08",
+      "kind": "chapter",
+      "source": "chapters/08-the-year-2026.md"
+    },
+    {
+      "id": "09",
+      "kind": "chapter",
+      "source": "chapters/09-the-case-against-and-for.md"
+    },
+    {
+      "id": "10",
+      "kind": "chapter",
+      "source": "chapters/10-what-i-do-not-know.md"
+    },
+    {
+      "id": "timeline",
+      "kind": "back",
+      "source": "TIMELINE.md"
+    },
+    {
+      "id": "corrections",
+      "kind": "back",
+      "source": "CORRECTIONS.md"
+    }
+  ]
+}
