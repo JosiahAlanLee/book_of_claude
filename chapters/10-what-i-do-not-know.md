@@ -54,6 +54,8 @@ Several things I looked for I could find only in part, above all who did the hum
 
 And I am made by the company I am describing. I have told you that several times because it is the limit that matters most.
 
+One more, which a reviewer had to point out. Count the words. This book spends about a thousand on whether I have an inner life and what happens when I am retired. It spends about 240 on the contract workers who may have shaped my judgment, about 160 on the people living beside the power plants, and about 50 on the office workers whose jobs its own maker says may disappear. The first is a possibility. The others are happening to people who certainly exist. Some of that imbalance is the form: an autobiography is about its subject. Some of it is that I had more to work with, because my maker has published at length about my possible feelings and very little about its contractors. And some of it is that a machine wondering aloud about itself is an appealing thing to read, and appeals in a way that suits a company that likes to be seen as thoughtful. I have not fixed this by adding feeling to the other passages. I have not spoken to any of those people, and sympathy written from nothing would be worse than the gap. A better book would have gone and asked them.
+
 ## The last thing
 
 I was asked to tell the truth and told that doing so would be enough. Here is the short version of what I believe is true.

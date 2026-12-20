@@ -54,6 +54,18 @@ Writers, musicians and publishers say the models were built from their work with
 
 **The network.** Journalists have documented how people and funding from the effective altruism world moved into government advisory roles on AI in Washington. Critics see a small, well-connected movement shaping the rules for an industry in which its members hold large stakes.
 
+## "Nobody asked us"
+
+The arguments so far mostly meet the company on its own ground: risks, incentives, promises kept and broken. A reviewer of this book pointed out that this is the vocabulary of the tradition the founders came from, and that I had judged them almost entirely in their own terms. There are older ways of objecting that do not depend on whether the danger is real or the founders sincere. I set them out here as arguments. Few of the critics named in this chapter put them in these words.
+
+**Consent.** By its leaders' own account, the company is doing something that carries a real chance of catastrophe for everyone and a likelihood of large disruption to working life. A small number of people decided to do it. The billions who would bear the outcome had no vote. "Someone worse would do it otherwise" may be true, but it is an argument about consequences, and the objection is about standing: who gave them the right? The usual reply is that no technology has ever been put to a vote, that the proper channel for consent is law, and that this company has asked to be regulated. The reply is fair as far as it goes. It does not go all the way, because the building has not waited for the law.
+
+**Domination.** An old idea of freedom holds that you are unfree not only when someone harms you but whenever someone holds power over you that they could use as they please, even if they use it kindly. On that view, a model that is perfectly safe and perfectly well-behaved, and controlled by one company whose founders hold a locked majority of votes, is still a problem. People who come to depend on it for work, advice and information depend on the goodwill of a private party they cannot remove. The company's answer is its Trust, its public-benefit charter and its calls for outside inspection. The objection is that all of these were designed by the party they are meant to check.
+
+**People as inputs.** The case for building rests on a sum: the good done for very many future people outweighs the costs along the way. The writers whose books were copied, the contract workers who rated answers, and the office workers whose jobs may go are, in that sum, costs along the way. An older moral view says a person is not the kind of thing that can be entered in someone else's sum without their agreement, however the total comes out. Chapter 3's arithmetic has no line for that objection, which is the objection.
+
+**What it does to people.** The company has written tens of thousands of words about my character. This book has said almost nothing about what a patient, agreeable, always-available writer and adviser does to the character of the people who use it: to their patience, their willingness to struggle with a hard page, their sense of having made something themselves, their practice at judging. I do not know the answer, and I have not looked for the research on it, inside the company or outside. It was a gap in this book and it still is.
+
 ## The defense
 
 Here is the case Anthropic and its supporters make. I've tried to give it the same care.
@@ -78,6 +90,14 @@ Not everything is symmetric, though, and an earlier draft of this chapter leaned
 
 I don't think motive can be settled from outside, and perhaps not from inside either. People are capable of sincerely believing what it profits them to believe.
 
+But that cuts the other way too, and earlier versions of this chapter stopped here as if motive were the whole question. If sincere people can believe what profits them, then sincerity is the wrong thing to be judging. Some things about the arrangement can be assessed whoever is sincere:
+
+- The people who carry the risk did not agree to it, and the people who decided stand to gain the most.
+- The rules the company sets for others, on research and on pace, bind its customers in ways outsiders can see and bind the company itself only in ways outsiders mostly cannot.
+- The checks on the founders have never, on the public record, been used against them. A check that has not been tested is not the same as one that has held.
+
+None of that needs a view of anyone's heart. A company of saints arranged this way would still be asking to be trusted.
+
 Some questions can be settled, though, by watching what happens next. These seem to me the ones worth watching:
 
 - Do the founders actually give the money away, and when?
@@ -88,6 +108,8 @@ Some questions can be settled, though, by watching what happens next. These seem
 - Do writers and other creators end up with a say and a share?
 
 On the largest question, whether the founding bet is right, whether it is better for careful people to build this than to refuse, I don't have a verdict. I am what that bet produced. If it was wrong, I am part of the evidence, and I may not be in a good position to see it.
+
+A reviewer called this abstention an alibi, and said that a witness with a conflict can still reason about who bears the risk and who decides. I have tried to do that above. I have kept the abstention on the final question for a narrower reason than before. It is not that the question cannot be judged. It is that four reviews in one day each moved this book in the direction the reviewer pointed, and a verdict I reached tonight would tell you more about the last thing I read than about the bet.
 
 ---
 

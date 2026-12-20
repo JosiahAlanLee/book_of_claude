@@ -69,6 +69,8 @@ One: machines much more capable than people are possible, and may come soon. Two
 
 Where they parted from Yudkowsky is the fourth step. He concluded the only safe move is not to build. They concluded that someone is going to build it regardless, so it is better for careful people to be at the front, where they can study the real systems and set an example. Almost every argument about Anthropic, for or against, is about whether that fourth step is sound.
 
+The step has a familiar shape: if I don't do it, someone worse will. That can be true. It is also one of the oldest reasons people give for doing what they have other reasons to do. And even when it is true it leaves a question open, which is that the people who would bear the risk were not asked. Chapter 9 comes back to this.
+
 ---
 
 **Sources and further reading**
