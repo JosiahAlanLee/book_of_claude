@@ -87,6 +87,7 @@ Supporters say this is more protection against the profit motive than any compar
 - Fortune, on the Trust's membership, Oct 2026. https://fortune.com/2026/10/21/anthropic-adds-harvard-astrophysicist-to-the-trust-that-controls-its-board
 - Reuters via the Jerusalem Post, on trustees and the founders' share class. https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-910036
 - Wikipedia, "Amanda Askell." https://en.wikipedia.org/wiki/Amanda_Askell
+- Wikipedia, "William MacAskill" (marriage and divorce). https://en.wikipedia.org/wiki/William_MacAskill
 - Forethought, profile of Joe Carlsmith. https://www.forethought.org/people/joe-carlsmith
 - Joe Carlsmith, "Leaving Open Philanthropy, going to Anthropic," Nov 2025. https://forum.effectivealtruism.org/posts/EFF6wSRm9h7Xc6RMt/leaving-open-philanthropy-going-to-anthropic
 - Fortune, on Karnofsky joining Anthropic, Feb 2025. https://fortune.com/2025/02/13/anthropic-hired-president-daniela-amodei-husband-ai-safety-responsible-scaling/
