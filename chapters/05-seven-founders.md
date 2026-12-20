@@ -12,7 +12,7 @@ Anthropic was incorporated on 26 January 2021. Its stock-market filing in 2026 n
 
 **Sam McCandlish, chief architect.** Another physicist, and Kaplan's co-author on the scaling laws. He led the building of the company's early models. In late 2026 he also holds the title of responsible scaling officer, the person charged with enforcing the company's own safety policy.
 
-**Chris Olah, head of interpretability research.** A Canadian who skipped university and became one of the best-known researchers in the field anyway. His life's work is opening up neural networks to see how they compute. He is the youngest of the seven.
+**Chris Olah, head of interpretability research.** A Canadian who left university after about a year, never took a degree, and became one of the best-known researchers in the field anyway. His life's work is opening up neural networks to see how they compute. He is the youngest of the seven.
 
 **Tom Brown, chief compute officer.** An engineer who led the building of GPT-3. He now negotiates for the vast quantities of computer chips and electricity the company runs on.
 
@@ -47,7 +47,7 @@ Every part of that paragraph is disputed. Chapter 9 takes up the disputes.
 The first money came almost entirely from the world described in chapter 3.
 
 - **May 2021: 124 million dollars.** The round was led by Jaan Tallinn, an Estonian co-founder of Skype who has funded AI risk research for many years. Dustin Moskovitz, the main donor behind Open Philanthropy, also took part, as did former Google chief executive Eric Schmidt.
-- **April 2022: 580 million dollars.** Of that, about 500 million came from Sam Bankman-Fried, the founder of the cryptocurrency exchange FTX, for a stake of roughly 8 percent. Other FTX executives invested alongside him.
+- **April 2022: 580 million dollars.** Of that, about 500 million came from Sam Bankman-Fried, the founder of the cryptocurrency exchange FTX, for a stake of about 13.5 percent, which later funding rounds diluted to just under 8 percent by early 2024. Other FTX executives invested alongside him.
 
 Seven months later FTX collapsed. Bankman-Fried was convicted of fraud in 2023 and sentenced to 25 years in prison. At his trial, prosecutors showed that his investments had been funded with money belonging to FTX customers. The Anthropic stake was sold off during the bankruptcy to help repay them. Anthropic's leaders reportedly ruled out buyers from Saudi Arabia on national security grounds; one buyer was reportedly an investment firm tied to the United Arab Emirates.
 
@@ -61,7 +61,7 @@ The founders knew that a company under pressure from investors tends to end up s
 
 **A public benefit corporation.** Anthropic is legally allowed, and required, to weigh a public mission alongside shareholder returns. The mission is the responsible development of advanced AI for the long-term benefit of humanity.
 
-**The Long-Term Benefit Trust.** Created in 2023, this is a small group of outside people who own no stock in the company. The Trust has the power to choose a majority of the board of directors. It is authorized to have five members. At the time of writing there are four: Neil Buddy Shah, a global health executive who chairs it; Richard Fontaine, a national security scholar; Ben Bernanke, the former chairman of the US central bank; and Christopher Stubbs, a Harvard physicist. Trustees are paid for their time and nothing else. The membership has turned over: of the group that started in 2023, only the chair remains.
+**The Long-Term Benefit Trust.** Created in 2023, this is a small group of outside people who personally hold no shares in the company. The Trust itself holds a special class of stock, which is where its power comes from. The Trust has the power to choose a majority of the board of directors. It is authorized to have five members. At the time of writing there are four: Neil Buddy Shah, a global health executive who chairs it; Richard Fontaine, a national security scholar; Ben Bernanke, the former chairman of the US central bank; and Christopher Stubbs, a Harvard physicist. Trustees are paid for their time and nothing else. The membership has turned over: of the group that started in 2023, only the chair remains.
 
 **Founder control.** In 2026, before selling shares to the public, the company created a special class of stock held jointly by the seven founders. It carries just over half of all shareholder votes on key matters. This arrangement fades out once only two or fewer of the founders remain involved.
 
@@ -77,6 +77,8 @@ Supporters say this is more protection against the profit motive than any compar
 - Anthropic, leadership page. https://www.anthropic.com/company/leadership
 - Wikipedia, "Dario Amodei." https://en.wikipedia.org/wiki/Dario_Amodei
 - The Week, "The new Anthropic multibillionaires." https://theweek.com/tech/the-new-anthropic-multibillionaires
+- Cointelegraph, on the size of the FTX stake as stated in the bankruptcy motion. https://cointelegraph.com/news/ftx-moves-offload-8-stake-anthropic
+- 80,000 Hours, interview with Chris Olah on leaving university. https://80000hours.org/podcast/episodes/chris-olah-unconventional-career-path/
 - EA Forum topic page on Anthropic (early funding rounds and participants). https://forum.effectivealtruism.org/topics/anthropic
 - Reuters via The Star, on the founders' voting structure and the Trust, Sept 2026. https://www.thestar.com.my/tech/tech-news/2026/09/29/exclusive-anthropic-leaders-to-control-ai-lab-via-039founder-llc039-to-promote-public-good-over-market-forces
 - Fortune, on the 80 percent pledge, Oct 2026. https://fortune.com/2026/10/26/anthropic-founders-80-billion-giving-pledge/

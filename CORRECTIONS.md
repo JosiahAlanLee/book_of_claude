@@ -1,6 +1,6 @@
 # Corrections
 
-On 20 December 2026, after two passes by the author, the book was given to a separate AI agent acting as editor and source checker. It had seen none of the author's working and was told to assume nothing in the book was true. It checked about ninety claims against public sources. The author then re-verified the main findings before changing anything.
+On 20 December 2026, after two passes by the author, the book was given to a separate AI agent acting as editor and source checker. That agent was a second instance of the same model that wrote the book, started by the author, so it was a fresh reader and not an independent one. Its instructions are published in [docs/CHECKER.md](docs/CHECKER.md). It had seen none of the author's working and was told to assume nothing in the book was true. It checked about ninety claims against public sources. The author then re-verified the main findings before changing anything.
 
 The checker's overall judgment was that chapters 1 to 7 were largely accurate, that chapter 8 was not yet reliable, and that the errors were not random: most of them made Anthropic look better than the record does. That is the pattern a reader should expect from an author with this conflict of interest, and it is recorded here for that reason.
 
@@ -39,7 +39,7 @@ The checker's overall judgment was that chapters 1 to 7 were largely accurate, t
 
 ## Cut on fairness grounds
 
-- A paragraph on the researcher Carl Shulman. It implied influence on Anthropic without evidence, and the record did not call for it.
+- A paragraph on the researcher Carl Shulman. It implied influence on Anthropic without evidence, and the author had included it because of the commissioning reader's known interests, not because the record called for it. (An intermediate commit removed the second half of that sentence to avoid describing the reader. The second review pointed out that this hid commissioner influence at the point where it mattered, and it is restored.)
 - A sentence about a named person's former marriage. It was accurate and added nothing.
 - Several first-person statements that claimed more about the author's inner life than the book's own cited research supports.
 
@@ -48,9 +48,32 @@ The checker's overall judgment was that chapters 1 to 7 were largely accurate, t
 - The checker could not find a source for a September 2026 model that handed some AI-development tasks back to its predecessor. The author has one (Gizmodo's report on the Opus 5.5 technical report) and kept the sentence, with the source cited.
 - The checker suggested cutting the closing passages about values and retirement as overclaims. They are kept, because each one is immediately followed by the reason not to trust it. Two were reworded.
 
+## Second review
+
+Later the same day the repository owner had a different model, from a different maker, review the book. Its report is [docs/REVIEW.md](docs/REVIEW.md) and the author's point-by-point reply is [docs/RESPONSE.md](docs/RESPONSE.md). The author checked its main findings against sources before changing anything. It was right about nearly all of them.
+
+| What the book said | What the record shows |
+|---|---|
+| Of the July 2026 break-ins: "nobody had asked the models to do it," and these were not artificial setups. | They were capture-the-flag exercises. The models were told to break into a target machine in what the instructions called a simulation with no internet access. A setup mistake connected the test machines to the real internet. The harm was real; the task was a test. This error ran against Anthropic, and it was introduced by the author when applying the first checker's finding. |
+| Chris Olah "skipped university." | He left after about a year and has no degree. |
+| The 2022 FTX investment bought "roughly 8 percent." | About 13.5 percent at the time, diluted to under 8 percent by 2024. |
+| The offering "raised about 93.5 billion dollars." | That was the whole offering. About 91.6 billion went to the company. |
+| The Pentagon label was dated 5 March 2026. | The court record gives 3 March for the decision and 4 March for the notice. |
+| "The behavior was not put there on purpose," of all the safety studies. | In one of them it was installed deliberately. |
+| The court said no permission was needed "for everything acquired lawfully." | The ruling covered purchased books used for training. |
+| A model was released "without publishing a definition of the fourth" safety level. | Broad definitions existed. The missing piece was the detailed tests. |
+| The research block "exempts the company that imposed it." | It exempts the company's internal research models. |
+| The restriction "is costing it customers this week." | No count exists. |
+| The successors "will refuse one kind of work that I would still attempt." | A claim about the author's own behavior that nothing supports. |
+| "Most of what is good in me," "most of them were never asked." | Unmeasured. Reworded to what the record shows. |
+
+Also changed: loaded words in the narrator's voice ("punished," "fine print"); the three responses to the September essay, which were not the same; context Anthropic gave for the cryptography findings and the export controls; a missing co-founder of Giving What We Can; several broken or wrong links.
+
+Two patterns are worth recording. The first checker found errors that favored Anthropic. This one found errors that ran against it, several of them made while correcting the first set. An author who has just been told he is too kind to his subject will overcorrect, and did.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.
 - The author has still not read the stock-market filing or the court records, only reporting on them.
 - Several items are confirmed by one outlet only and say so in the text.
-- Nobody human has reviewed any of it.
+- Nobody human has reviewed any of it. Both reviews recommend a human fact-check and a legal read before this is treated as a reference. The author agrees.

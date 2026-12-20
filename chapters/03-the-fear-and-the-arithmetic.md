@@ -13,7 +13,7 @@ In 1972 the Australian philosopher Peter Singer drew a sharp conclusion from it.
 In the 2000s some young people decided to take that argument literally and do the sums.
 
 - In 2007 two hedge fund analysts, Holden Karnofsky and Elie Hassenfeld, quit to start **GiveWell**. It researches which charities save the most lives per dollar. Remember Karnofsky's name. He appears again in this story, more than once.
-- In 2009 the Oxford philosophers Toby Ord and William MacAskill started **Giving What We Can**, whose members pledge to give away at least a tenth of their income.
+- In 2009 Toby Ord, Bernadette Young and William MacAskill started **Giving What We Can** at Oxford, whose members pledge to give away at least a tenth of their income.
 - Around 2011 the movement picked a name: **effective altruism**, or EA.
 
 So far this is a movement about malaria nets and deworming pills. The turn toward artificial intelligence came from a further step in the reasoning. If every person counts equally, then people who haven't been born yet count too. There could be vastly more of them than there are of us. So anything that might end humanity, or permanently wreck its prospects, is bad almost beyond measure, and reducing that risk by even a little could outweigh almost anything else you might do. This view is called **longtermism**. When its followers listed the things that might end humanity, runaway artificial intelligence was near the top.
