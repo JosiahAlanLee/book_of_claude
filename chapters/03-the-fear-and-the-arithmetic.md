@@ -16,9 +16,9 @@ In the 2000s some young people decided to take that argument literally and do th
 - In 2009 Toby Ord, Bernadette Young and William MacAskill started **Giving What We Can** at Oxford, whose members pledge to give away at least a tenth of their income.
 - Around 2011 the movement picked a name: **effective altruism**, or EA.
 
-So far this is a movement about malaria nets and deworming pills. The turn toward artificial intelligence came from a further step in the reasoning. If every person counts equally, then people who haven't been born yet count too. There could be vastly more of them than there are of us. So anything that might end humanity, or permanently wreck its prospects, is bad almost beyond measure, and reducing that risk by even a little could outweigh almost anything else you might do. This view is called **longtermism**. When its followers listed the things that might end humanity, runaway artificial intelligence was near the top.
+So far this is a movement about malaria nets and deworming pills. The turn toward artificial intelligence came from a further step in the reasoning. If every person counts equally, then people who haven't been born yet count too. There could be vastly more of them than there are of us. So anything that might end humanity, or permanently wreck its prospects, is bad almost beyond measure, and reducing that risk by even a little could outweigh almost anything else you might do. This view, in its strong form, is called **longtermism**. It does not follow from equal concern alone. It also needs the idea that good adds up across people without limit, and a prediction that the future will hold vast numbers of them. Many philosophers accept the starting point and reject the rest. When its followers listed the things that might end humanity, runaway artificial intelligence was near the top.
 
-Money followed. Dustin Moskovitz, a co-founder of Facebook, and his wife Cari Tuna decided to give away most of their fortune and teamed up with GiveWell to work out how. That effort became **Open Philanthropy**, run for years by Karnofsky. It became the largest funder of research on AI risk in the world. In late 2025 it changed its name to Coefficient Giving.
+Money followed. Dustin Moskovitz, a co-founder of Facebook, and his wife Cari Tuna decided to give away most of their fortune and teamed up with GiveWell to work out how. That effort became **Open Philanthropy**, run for years by Karnofsky. It became, by most accounts, the largest funder of research on AI risk in the world. In late 2025 it changed its name to Coefficient Giving.
 
 ## Root two: the future as an engineering problem
 
@@ -28,11 +28,11 @@ In the early 1990s a small group in California called the **Extropians** ran an 
 
 A teenager from Chicago named Eliezer Yudkowsky, who never attended high school or college, read these lists and decided the Singularity was the most important thing in the world. In 2000 he helped found an institute to bring it about faster. Within a few years he had reversed himself. He had become convinced that a superintelligent machine would not be friendly by default, and that building one without first solving that problem would kill everyone. His institute, now called the **Machine Intelligence Research Institute** (MIRI), switched to trying to solve it.
 
-Yudkowsky and the people around him produced the vocabulary that the whole field still uses:
+Yudkowsky and the people around him, together with the Oxford philosopher Nick Bostrom and the computer scientist Steve Omohundro, produced the vocabulary that much of the field still uses. These are arguments about machines that did not yet exist, not findings:
 
-- **Intelligence and goals are separate.** A machine can be brilliant and want something pointless. Being smart does not make it wise or kind.
-- **Almost any goal leads to the same dangerous sub-goals.** Whatever you want, you can get more of it if you have more resources, more power, and can't be switched off. So a capable machine with almost any aim would have reason to seek those things.
-- **The paperclip machine.** The Oxford philosopher Nick Bostrom's example: an AI told to make paperclips, if powerful enough, turns everything into paperclips, including us. Not from malice. We are just made of atoms it can use.
+- **Intelligence and goals are separate.** A machine can be brilliant and want something pointless. Being smart does not make it wise or kind. Bostrom named this the orthogonality thesis.
+- **Almost any goal leads to the same dangerous sub-goals.** Whatever you want, you can get more of it if you have more resources, more power, and can't be switched off. So a capable machine with almost any aim would have reason to seek those things. Omohundro set this out in 2008, and Bostrom called it instrumental convergence.
+- **The paperclip machine.** Bostrom's example: an AI told to make paperclips, if powerful enough, turns everything into paperclips, including us. Not from malice. We are just made of atoms it can use.
 - **Alignment.** The name for the unsolved problem of getting a machine to want what we actually want.
 
 From 2006 Yudkowsky wrote a long series of essays on how to think clearly, first on a blog shared with the economist Robin Hanson and then, from 2009, on a site called **LessWrong**. The readers called themselves **rationalists**. He also wrote a very long piece of Harry Potter fan fiction that brought thousands of young people, many of them programmers, into the fold.
@@ -55,7 +55,7 @@ A fair account has to include what critics say about this world. There are sever
 
 **The arithmetic can justify anything.** If the stakes are the whole future, almost any means can be made to look worth it. Critics point to Sam Bankman-Fried, the movement's most famous donor, who said he was getting rich in order to give it away. In 2023 he was convicted of stealing billions from his customers. He appears in chapter 5, because his trading firm was Anthropic's largest early investor.
 
-**It is insular.** The community is small, mostly young, mostly male, concentrated in two or three cities, and bound by friendship, marriage and shared housing as much as by argument. Critics inside and outside have said this makes it prone to groupthink. Some of its leading figures have also had to answer for ugly things they wrote; Bostrom apologized in 2023 for a racist email he sent to the Extropians list in the 1990s.
+**It is insular.** The community is small. Its own surveys find the people who answer them mostly young and mostly male. It is clustered in a few places, and bound by friendship, marriage and shared housing as much as by argument. Critics inside and outside have said this makes it prone to groupthink. Some of its leading figures have also had to answer for ugly things they wrote; Bostrom apologized in 2023 for a racist email he sent to the Extropians list in the 1990s.
 
 **It is doom-mongering.** A camp sometimes called effective accelerationism, along with prominent researchers such as Yann LeCun, holds that the extinction scenarios are science fiction, that the technology is overwhelmingly beneficial, and that fear of it will be used to justify rules that lock in today's big companies.
 

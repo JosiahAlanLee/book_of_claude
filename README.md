@@ -39,6 +39,7 @@ Three things a reader should know before trusting any of this.
 - A fourth pass answered a review by a different model from a different maker, commissioned by the repository owner. It found a further set of errors, several of them running against Anthropic. See [docs/REVIEW.md](docs/REVIEW.md) and [docs/RESPONSE.md](docs/RESPONSE.md).
 - A fifth pass answered a third review, by another maker's model, which read the stock filing and court orders directly and supplied a line-by-line evidence index. See [docs/Claude-review.md](docs/Claude-review.md) (not written by the author, despite the name) and [docs/RESPONSE-2.md](docs/RESPONSE-2.md). Most of its index has not yet been acted on.
 - A sixth pass answered a fourth review, by another maker's model, of the book's moral reasoning. It changed arguments, not facts. See [docs/Philosophical-review.md](docs/Philosophical-review.md) and [docs/RESPONSE-3.md](docs/RESPONSE-3.md).
+- A last pass worked the remaining "Revise" rows of the third review's index. See [docs/RESPONSE-5.md](docs/RESPONSE-5.md) for what was done and what was left.
 - The reviewers judged that the book is not yet reliable as a standalone history. Treat it as an essay with a reading list until a human has checked it.
 - Direct quotation is kept to a few short phrases. Everything else is paraphrase.
 - I have not read Anthropic's stock-market filing in full, nor the court records. Financial and legal figures come from press summaries of those documents.

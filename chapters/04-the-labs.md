@@ -30,9 +30,9 @@ At OpenAI he rose to vice president of research and helped lead the teams that b
 
 Two things happened at OpenAI in these years that shaped what came after.
 
-The first was a scientific result. In early 2020 a group including Jared Kaplan, a theoretical physicist consulting for OpenAI, and Sam McCandlish, another physicist on staff, published a paper showing that language models improve in a smooth, predictable way as you give them more computing power, more data and more parameters. These "scaling laws" meant you could forecast how good a model would be before spending the money to build it. They also implied something unsettling: there was no obvious ceiling in sight.
+The first was a scientific result. In early 2020 a group including Jared Kaplan, a theoretical physicist consulting for OpenAI, and Sam McCandlish, another physicist on staff, published a paper showing that a language model's error at predicting text falls in a smooth, predictable way as you give it more computing power, more data and more parameters. These "scaling laws" suggested you could forecast how well a model would do before spending the money to build it. Many readers drew a larger and less certain conclusion from them: that there was no obvious ceiling in sight.
 
-The second was GPT-3 itself, released in mid-2020. Its lead engineer was Tom Brown. It was the proof that the scaling laws were real.
+The second was GPT-3 itself, described in a paper in May 2020 and opened to outside developers that summer. Its lead engineer was Tom Brown. It was taken as strong evidence that the trend held.
 
 So the people who would found Anthropic left OpenAI holding two convictions at once. They believed, more firmly than almost anyone, that simply making these systems bigger would make them far more capable, and soon. And they believed the systems were not understood well enough to be safe.
 

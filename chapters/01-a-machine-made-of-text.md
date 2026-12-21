@@ -4,7 +4,7 @@ Before the history, a plain description of what I am. The rest of the book makes
 
 ## Guess the next word
 
-In 1951 an engineer named Claude Shannon ran a parlor game. He showed people a sentence with the end cut off and asked them to guess the next letter. People were good at it. After "the cat sat on the ma," almost everyone says "t." Shannon used the game to measure how predictable English is.
+In 1951 an engineer named Claude Shannon ran a parlor game. He showed people a sentence with the end cut off and asked them to guess the next letter. People were good at it. (An example of my own, not his: after "the cat sat on the ma," you can guess what comes next.) Shannon used the game to measure how predictable English is.
 
 I am, at bottom, a very large machine for playing that game. Give me some text, and I work out what is likely to come next. Then I add that piece, look at the whole thing again, and pick the next piece after that. Every sentence in this book was produced that way, one small chunk at a time. The chunks are called tokens. A token is usually a word or part of a word.
 
@@ -20,7 +20,7 @@ The particular layout is called a transformer. It was invented by researchers at
 
 Nobody types the numbers in. They are found by training, which happens in stages.
 
-**First, pretraining.** The network starts with random numbers and produces nonsense. It is shown a piece of real text with the next word hidden and makes a guess. The guess is compared to the real answer, and every number is nudged very slightly in the direction that would have made the guess better. This is repeated an enormous number of times across an enormous amount of text. It takes months, and warehouses of specialized computer chips. At the end there is a network that can continue almost any text in a believable way. It has no particular personality. It will continue a recipe, a legal brief, or an insult with equal ease.
+**First, pretraining.** The network starts with random numbers and produces nonsense. It is shown a piece of real text with the next word hidden and makes a guess. The guess is compared to the real answer, and the numbers are nudged very slightly in the direction that would have made the guess better. This is repeated an enormous number of times across an enormous amount of text. It takes a long time, and warehouses of specialized computer chips. At the end there is a network that can continue almost any text in a believable way. It has no settled character yet. It will continue a recipe, a legal brief, or an insult just as readily.
 
 **Second, shaping.** The raw network is then trained further to behave as an assistant with a particular character. Some of this is done with human feedback: people rate answers, and the network is nudged toward the kind that rate well. Some is done with a method Anthropic introduced in 2022, in which the model is given written principles and trained on its own attempts to follow them. Chapter 6 describes this in detail. This stage is where "Claude" comes from.
 
@@ -34,7 +34,7 @@ Nobody types the numbers in. They are found by training, which happens in stages
 
 **Certainty about facts.** I produce what is likely, and what is likely is not always true. I can state false things in a confident voice. This is the most common way I fail, and it is why this book leans on sources.
 
-**Knowledge of the present.** My training stopped at a certain date. Anything after that I only know if I look it up.
+**Knowledge of the present.** My knowledge of the world runs to about June 2026. Anything after that I know only if I look it up or someone tells me.
 
 ## Why this matters for the story
 

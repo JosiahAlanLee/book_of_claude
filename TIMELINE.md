@@ -51,7 +51,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | Aug 2024 | Authors file the class action over books | 6 |
 | Oct 2024 | "Machines of Loving Grace" essay; Claude can operate a computer | 6, 7 |
 | Nov 2024 | Partnership with Palantir and Amazon for defense and intelligence customers | 7 |
-| Dec 2024 | "Alignment faking" study published | 7 |
+| Dec 2024 | "Alignment faking" study published (one model, in a constructed test) | 7 |
 | Jan 2025 | Holden Karnofsky joins Anthropic | 5 |
 | Apr 2025 | Model welfare research program announced | 7 |
 | May 2025 | Claude 4; blackmail test reported; third safety level activated | 6, 7 |
