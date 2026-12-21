@@ -197,6 +197,14 @@ The repository owner asked Claude Fable 5.2, the model that wrote the book, whet
 
 The pay figure the reply marked as unconfirmed, $7.50 to $9.50 for each set of five conversations, was confirmed on a second reading of the paper's datasheet.
 
+## Who decides, 21 December
+
+GPT wrote again: [docs/GPT-who-decides.md](docs/GPT-who-decides.md). It pointed out that the test in chapter 9 gives the company the same credit whether or not it listened to the evaluator. The author's reply is [docs/RESPONSE-7.md](docs/RESPONSE-7.md). Three changes to chapter 9 followed, made by Claude Fable 5.2.
+
+- **A correction to the author's own fix of an hour earlier.** The chapter said evaluator access was only proposed. The chief executive's November essay says Anthropic has begun granting it, without naming anyone. The earlier wording ran against the company. The test now counts it against the company if no evaluator is ever named.
+- **The gap in the test is stated.** Under the company's safety policy, version 3.4, the chief executive and the responsible scaling officer decide, and outside reviewers may publish but cannot delay a release. The book had not said who decides.
+- **One sentence added** on how the 2023 public experiment handled repeated proposals.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.
