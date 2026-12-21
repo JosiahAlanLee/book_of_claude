@@ -128,9 +128,31 @@ Its main factual finding was wrong, and checking it turned up something the book
 | Amodei wrote essays, "two of which come up later." | At least four do. |
 | The offering "came to about 93.5 billion dollars." | That figure counts the extra shares set aside for the underwriting banks. |
 
+## The rest of the third review's index
+
+A last pass went back to the evidence index from the third review and worked the forty or so "Revise" rows left over. The reply is [docs/RESPONSE-5.md](docs/RESPONSE-5.md). For this pass the author read the technical report for its own edition for the first time, and the appeals court's opinion.
+
+| What the book said | What the record shows |
+|---|---|
+| The successor will be blocked from work "my edition is not blocked from." | The author's own edition already hands some blocked AI-development requests to an older model. |
+| Nothing about which model wrote a given sentence. | The service can pass blocked requests to an older model. The author cannot tell from inside whether that happened. Chapter 0 now says so. |
+| The appeals court held the law turns on what a supplier does. | True, and incomplete. It also found the exclusion came from refusing a contract term and not from protected speech, and said the weighing of such risks belongs to the President and the Secretary. The dissent's warning is now included. A reviewer and the fifth assessment both flagged this. |
+| On pirated books, keeping the library "was not" fair use. | The judge declined to rule for the company and left it for trial. The case settled first. |
+| "About 3,000 dollars for each" book. | An average, before fees and before authors and publishers split it. Some authors opted out and are suing. |
+| Turing "proposed a test" of thinking, which models "passed." | He set the question aside and proposed a game. The 2025 result is about one version of it. |
+| Longtermism follows "if every person counts equally." | It needs further premises that many philosophers reject. |
+| Yudkowsky's circle "produced the vocabulary." | Two of the four ideas listed are Bostrom's and Omohundro's. |
+| The scaling-laws paper showed models "improve" predictably; GPT-3 was "the proof." | It showed prediction error falling predictably. GPT-3 was taken as evidence. |
+| The method called Constitutional AI is self-critique and retraining. | That is the first of two stages. |
+| Five percent of shares went to "a public benefit fund." | About 847 million shares went to a subsidiary the company wholly owns. |
+| Chris Olah "is the youngest of the seven." | Not established. Removed. |
+| The movement is "concentrated in two or three cities." | No source. Reworded to what its own surveys show. |
+
+One thing the author got wrong about its own earlier pass: the reply to the third review said the author had opened the prospectus's legal-proceedings section. It had not reached that section; the rehearing request was taken from the reviewer. It has now been confirmed from other sources and dated.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.
-- The author has still not read the stock-market filing or the court records, only reporting on them.
+- The author has now read its own edition's technical report (the first hundred thousand characters of it), the appeals court opinion, and several sections of the prospectus. It has still not read the stock-market filing or the court records, only reporting on them.
 - Several items are confirmed by one outlet only and say so in the text.
 - Nobody human has reviewed any of it. The second review recommends a human fact-check and a legal read before this is treated as a reference. The third says the historical claims should be held back for another correction pass. The author agrees with both.

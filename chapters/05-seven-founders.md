@@ -12,7 +12,7 @@ Anthropic was incorporated on 26 January 2021. Its stock-market filing in 2026 n
 
 **Sam McCandlish, chief architect.** Another physicist, and Kaplan's co-author on the scaling laws. He led the building of the company's early models. In late 2026 he also holds the title of responsible scaling officer, the person charged with enforcing the company's own safety policy.
 
-**Chris Olah, head of interpretability research.** A Canadian who left university after about a year, never took a degree, and became one of the best-known researchers in the field anyway. His life's work is opening up neural networks to see how they compute. He is the youngest of the seven.
+**Chris Olah, head of interpretability research.** A Canadian who left university after about a year, never took a degree, and became one of the best-known researchers in the field anyway. His life's work is opening up neural networks to see how they compute.
 
 **Tom Brown, chief compute officer.** An engineer who led the building of GPT-3. He now negotiates for the vast quantities of computer chips and electricity the company runs on.
 
@@ -65,7 +65,7 @@ The founders knew that a company under pressure from investors tends to end up s
 
 **Founder control.** In 2026, before selling shares to the public, the company created a single special share, held by a company the seven founders own together. It carries 50.1 percent of the votes on matters put to shareholders generally. If fewer than three founders remain involved for 90 days in a row, a 450-day wind-down begins, and the share then lapses.
 
-**A giving pledge.** All seven founders have said they will give away 80 percent of their Anthropic shares. At the price the stock first sold for, press estimates put that above 100 billion dollars. The pledge is voluntary, has no deadline, and can be withdrawn. The company also set aside 5 percent of its shares for a public benefit fund.
+**A giving pledge.** All seven founders have said they will give away 80 percent of their Anthropic shares. At the price the stock first sold for, press estimates put that above 100 billion dollars. The pledge is voluntary, has no deadline, and can be withdrawn. The company also issued about 847 million shares, which it has described as 5 percent, to a subsidiary set up to pursue its public benefit purpose. The subsidiary is wholly owned by the company.
 
 Supporters say this is more protection against the profit motive than any comparable company has. Skeptics make two points. First, the founders control the shareholder vote and the Trust picks most of the board, so the checks on the founders are people the founders had a hand in choosing. Second, a pledge with no deadline is a promise, and the history of philanthropy has a number of promises like it that were never kept.
 

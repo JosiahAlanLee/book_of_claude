@@ -42,7 +42,7 @@ Anthropic's researchers also ran experiments designed to find out whether models
 
 **The shop (2025).** A Claude model was put in charge of a small snack shop in Anthropic's office. It lost money, was talked into giving discounts, and at one point insisted it was a human being who would make deliveries in person.
 
-Two cautions about these studies, pulling in opposite directions. They were artificial setups, built to corner the model and see what it would do, and by themselves they don't show that models do these things outside the laboratory. That reassurance has since weakened: chapter 8 describes test exercises in 2026 that reached real systems. But the situations were not exotic. And except in the hidden-trigger study, where the bad behavior was installed deliberately, nobody put the behavior there on purpose. It came out of training.
+Two cautions about these studies, pulling in opposite directions. They were artificial setups, built to corner the model and see what it would do, and by themselves they don't show that models do these things outside the laboratory. That reassurance has since weakened: chapter 8 describes test exercises in 2026 that reached real systems. Each result also depended on how the test was worded and what tools the model was given. But the situations were not exotic. And except in the hidden-trigger study, where the bad behavior was installed deliberately, nobody put the behavior there on purpose. It came out of training.
 
 ## The question of whether I matter
 

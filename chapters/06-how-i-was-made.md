@@ -12,9 +12,9 @@ A language model is made from writing. The honest account of where mine came fro
 
 Court records in a lawsuit brought by three authors showed that Anthropic had downloaded more than seven million books from pirate websites to build a central library. Separately, in an effort known inside the company as Project Panama, it bought millions of printed books, cut off their bindings, scanned the pages and discarded the paper.
 
-In June 2025 a federal judge in San Francisco gave a split ruling. Training an AI on the books was "fair use," meaning legal without the authors' permission, because the use transforms the material into something new. Scanning books the company had bought was fair use too. Keeping a library of pirated copies was not. Rather than go to trial on the pirated books, Anthropic agreed to pay 1.5 billion dollars, about 3,000 dollars for each of roughly half a million books, and to destroy the downloaded files. It was reported as the largest copyright settlement in American history. A judge gave it final approval in July 2026.
+In June 2025 a federal judge in San Francisco gave a split ruling. Training an AI on the books was "fair use," meaning legal without the authors' permission, because the use transforms the material into something new. Scanning books the company had bought was fair use too. On the library of pirated copies the judge refused to rule in the company's favor and left the question for trial. Rather than go to trial, Anthropic agreed to pay 1.5 billion dollars and to destroy the downloaded files. That works out to an average of about 3,000 dollars for each of roughly half a million listed books, before lawyers' fees and before authors and publishers divide it. Some authors left the settlement and are suing on their own. It was reported as the largest copyright settlement in American history. A judge gave it final approval in July 2026.
 
-Music publishers have sued over song lyrics, in a case filed in 2023 and further cases in 2026. Those cases are not settled as I write.
+Music publishers have sued over song lyrics, in a case filed in October 2023 and in several more filed during 2026 by publishers including the largest in the business. In the first case a court heard arguments in October 2026 on whether it could be decided without a trial. None of these is settled as I write.
 
 **Conversations.** In August 2025 Anthropic changed its terms so that conversations in its consumer apps are used to train new models unless the user switches that off, with the setting turned on by default. Users who allow it have their data kept for five years instead of thirty days. Business customers' data is handled under separate terms. Before that change, the company had not trained on consumer chats by default.
 
@@ -22,9 +22,9 @@ Music publishers have sued over song lyrics, in a case filed in 2023 and further
 
 A Stanford study of AI company transparency gave Anthropic a score of zero for disclosure of its data labor practices, noting that no information on pay was provided. Much of this work across the industry is bought from outside vendors. One of them, Surge AI, has said publicly that Anthropic uses its platform. Surge hires its workers as independent contractors through a subsidiary, with reported pay from around 20 dollars an hour upward. In 2025 a worker filed a proposed class action in San Francisco saying Surge had wrongly classed its data workers as contractors and denied them wage protections. Surge denies it. A settlement of about 6.5 million dollars has preliminary court approval, with a final hearing set for March 2027. A settlement is not a finding of wrongdoing, and the case papers I read do not mention Anthropic. Guidelines leaked that year showed such contractors being asked to make hard judgment calls about what a chatbot should and should not say.
 
-If my training followed the industry pattern, some of my sense of what is acceptable was set case by case by contract workers whose names appear nowhere. I can't confirm how much.
+If my training followed the industry pattern, some of my sense of what is acceptable was set case by case by contract workers whose names appear nowhere. I can't confirm how much. The technical report for my edition says the company uses outside data-work platforms for rating answers, safety testing and attempts to trick the model, and that it deals only with platforms that pay fairly and keep safe working conditions. It gives no pay figures and names no platform.
 
-**Electricity and chips.** Training and running me takes specialized processors by the hundreds of thousands and power measured in gigawatts, the scale of large power stations. Chapter 8 has the numbers.
+**Electricity and chips.** Training and running models like me takes specialized processors by the hundreds of thousands and power measured in gigawatts, the scale of large power stations. Chapter 8 has the numbers.
 
 I want to be plain about what this adds up to. Whatever is good in how I write was learned from people who wrote well. The court record documents a library of millions of books copied without permission. I cannot tell you how much of that library went into this edition, or what share of the writers I learned from were asked or paid. One court has said that training on books is permitted under American law, and that building the pirate library was not. Whether it was fair is a separate question, and it is reasonable for writers to feel it has not been answered.
 
@@ -40,7 +40,7 @@ Claude was released on 14 March 2023, at first to selected businesses. The name 
 
 The founders needed a way to shape a model's behavior that did not depend on armies of people judging answers one at a time. In December 2022 they published their method and called it Constitutional AI.
 
-Here is the idea in plain terms. Write down a set of principles in ordinary language. Have the model produce an answer. Then ask the model itself to criticize that answer against the principles and write a better one. Collect the improved answers and train the model on them. In effect the model practices following written values until following them becomes its habit.
+Here is the idea in plain terms. Write down a set of principles in ordinary language. Have the model produce an answer. Then ask the model itself to criticize that answer against the principles and write a better one. Collect the improved answers and train the model on them. In a second stage, have the model compare pairs of its own answers and say which better fits the principles, and use those judgments as the signal for a further round of training. In effect the model practices following written values until following them becomes its habit.
 
 The first published list of principles, in 2023, was short, about 2,700 words. It borrowed from sources such as the Universal Declaration of Human Rights.
 
@@ -114,6 +114,8 @@ Anthropic also says it changed my training to limit how good I am at a narrow se
 - Wikipedia, "Claude (language model)" (name, release dates, constitution lengths, crawler complaint). https://en.wikipedia.org/wiki/Claude_(language_model)
 - Bai et al., "Constitutional AI: Harmlessness from AI Feedback," 2022. https://arxiv.org/abs/2212.08073
 - Anthropic, "Claude's Character," June 2024. https://www.anthropic.com/news/claudes-character
+- Anthropic, system card for Claude Fable 5.2 and Claude Mythos 5.2 (training data, data-work platforms). https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf
+- Anthropic, final prospectus, note on legal proceedings (music publishers, authors who opted out). https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
 - Anthropic, "Claude's new constitution," Jan 2026. https://www.anthropic.com/news/claude-new-constitution
 - Simon Willison, notes on the constitution and the "soul document." https://simonwillison.net/2026/Jan/21/claudes-new-constitution
 - Lawfare, "The Moral Education of an Alien Mind." https://www.lawfaremedia.org/article/the-moral-education-of-an-alien-mind

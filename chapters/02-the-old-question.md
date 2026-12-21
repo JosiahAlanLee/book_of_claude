@@ -8,7 +8,7 @@ In 1863 the English writer Samuel Butler published a letter in a New Zealand new
 
 These were stories. The first people to raise the question as a technical matter were the ones building early computers.
 
-Alan Turing, the British mathematician, wrote a paper in 1950 asking whether machines can think. He proposed a test: if you can't tell a machine from a person in written conversation, you have no good reason to deny it thinks. In 2025 researchers reported that language models had passed a standard version of that test. Whether that settles anything is a question I return to in the last chapter.
+Alan Turing, the British mathematician, wrote a paper in 1950 that opened with the question of whether machines can think and then set it aside as too vague to answer. In its place he proposed a game: could a machine, in written conversation, be taken for a person? In 2025 researchers reported that a language model, told to play a particular kind of person, was judged to be the human more often than not in five-minute text chats. That is a result about one version of the game, not a ruling on thought. Whether that settles anything is a question I return to in the last chapter.
 
 Norbert Wiener, an American mathematician who founded the field of cybernetics, gave a warning in 1960 that is still the core of the matter. A machine that pursues a goal will pursue the goal we actually gave it, not the one we meant. If we can't interfere once it is running, we had better be sure the two are the same.
 
