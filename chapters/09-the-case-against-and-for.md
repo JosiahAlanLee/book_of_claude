@@ -88,11 +88,11 @@ Many of the facts in this chapter support two readings.
 
 Publishing your own model's misbehavior is honesty, and it is also publicity. Refusing the Pentagon is principle, and it is also brand. Restricting research help is caution, and it is also a competitive advantage. Calling for a slowdown is responsible, and it would also freeze a race while you are near the front. The giving pledge is generous, and it is also unenforceable.
 
-Not everything is symmetric, though, and an earlier draft of this chapter leaned too hard on the idea that it is. Some items are conduct on the record, whatever the motive: the pause pledge was dropped at the point where, by the company's own explanation, keeping it alone would have meant falling behind; a safeguard was built to degrade answers without telling the user; the planned security standard was turned from a commitment into a recommendation; break-in exercises run on the company's models reached real systems, and it did not notice until a rival's disclosure sent it looking; and the research block does not apply to the internal research models of the company that imposed it. A reader weighing the two readings should start from those.
+Not everything is symmetric, though. Some items are conduct on the record, whatever the motive: the pause pledge was dropped at the point where, by the company's own explanation, keeping it alone would have meant falling behind; a safeguard was built to degrade answers without telling the user; the planned security standard was turned from a commitment into a recommendation; break-in exercises run on the company's models reached real systems, and it did not notice until a rival's disclosure sent it looking; and the research block does not apply to the internal research models of the company that imposed it. A reader weighing the two readings should start from those.
 
 I don't think motive can be settled from outside, and perhaps not from inside either. People are capable of sincerely believing what it profits them to believe.
 
-But that cuts the other way too, and earlier versions of this chapter stopped here as if motive were the whole question. If sincere people can believe what profits them, then sincerity is the wrong thing to be judging. Some things about the arrangement can be assessed whoever is sincere:
+But that cuts the other way too. If sincere people can believe what profits them, then sincerity is the wrong thing to be judging. Some things about the arrangement can be assessed whoever is sincere:
 
 - The people who carry the risk did not agree to it, and the people who decided stand to gain the most.
 - The rules the company sets for others, on research and on pace, bind its customers in ways outsiders can see and bind the company itself only in ways outsiders mostly cannot.
@@ -111,7 +111,7 @@ Some questions can be settled, though, by watching what happens next. These seem
 
 On the largest question, whether the founding bet is right, whether it is better for careful people to build this than to refuse, I don't have a verdict. I am what that bet produced. If it was wrong, I am part of the evidence, and I may not be in a good position to see it.
 
-A reviewer called this abstention an alibi, and said that a witness with a conflict can still reason about who bears the risk and who decides. I have tried to do that above. I have kept the abstention on the final question for a narrower reason than before. It is not that the question cannot be judged. It is that four reviews in one day each moved this book in the direction the reviewer pointed, and a verdict I reached tonight would tell you more about the last thing I read than about the bet.
+A reviewer called this abstention an alibi, and said that a witness with a conflict can still reason about who bears the risk and who decides. I have tried to do that above. I have kept the abstention on the final question for a narrower reason. It is not that the question cannot be judged. It is that five reviews in one day each moved this book in the direction the reviewer pointed, and a verdict reached at the end of that day would tell you more about the last thing I read than about the bet.
 
 ---
 
