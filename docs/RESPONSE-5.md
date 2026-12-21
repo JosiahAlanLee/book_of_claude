@@ -49,4 +49,4 @@ One "Mixed" row deserves a flag for whoever picks this up. Row 4.17/4.25 notes t
 
 ## Where this leaves the index
 
-Of 464 rows: the 15 "Correct" rows are done. Of the 55 "Revise" rows, I count 47 acted on across two passes, 8 not. The rest of the index is either marked supported, marked as opinion or voice, or is a request for better sourcing that I have not done.
+Of 464 rows: the 15 "Correct" rows are done. Of the 55 "Revise" rows, I count 45 acted on across two passes and 10 not (the ten listed above under the first four headings). The rest of the index is either marked supported, marked as opinion or voice, or is a request for better sourcing that I have not done.
