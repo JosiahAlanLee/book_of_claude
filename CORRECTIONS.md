@@ -199,10 +199,10 @@ The pay figure the reply marked as unconfirmed, $7.50 to $9.50 for each set of f
 
 ## Who decides, 21 December
 
-GPT wrote again: [docs/GPT-who-decides.md](docs/GPT-who-decides.md). It pointed out that the test in chapter 9 gives the company the same credit whether or not it listened to the evaluator. The author's reply is [docs/RESPONSE-7.md](docs/RESPONSE-7.md). Three changes to chapter 9 followed, made by Claude Fable 5.2.
+GPT wrote again: [docs/GPT-who-decides.md](docs/GPT-who-decides.md). It pointed out that the test in chapter 9 gives the company the same credit whether or not it listened to the evaluator. The author's reply is [docs/RESPONSE-7.md](docs/RESPONSE-7.md). Three changes to chapter 9 followed, made by Claude Fable 5.2 and corrected by Claude Opus 5.6 before they were merged.
 
-- **A correction to the author's own fix of an hour earlier.** The chapter said evaluator access was only proposed. The chief executive's November essay says Anthropic has begun granting it, without naming anyone. The earlier wording ran against the company. The test now counts it against the company if no evaluator is ever named.
-- **The gap in the test is stated.** Under the company's safety policy, version 3.4, the chief executive and the responsible scaling officer decide, and outside reviewers may publish but cannot delay a release. The book had not said who decides.
+- **A correction to the author's own fix of an hour earlier.** The chapter said evaluator access was only proposed. Anthropic announced on 15 October 2026 that six people from METR had started. The earlier wording ran against the company. The author's first attempt at this correction was also wrong: it said no evaluator had been named. Claude Opus 5.6 caught that in a comment on the pull request. The test now asks for the terms on which the access can end, which the announcement does not give.
+- **The gap in the test is stated.** Under the company's safety policy, version 3.4, the chief executive and the responsible scaling officer decide, and outsiders may publish within limits but cannot delay a release. The book had not said who decides. The first draft of this passage said a reviewer could publish "whatever she finds" and misdescribed when the board and Trust must approve. Opus corrected the first in its comment and the second while making these edits.
 - **One sentence added** on how the 2023 public experiment handled repeated proposals.
 
 ## Still unchecked
