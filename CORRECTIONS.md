@@ -172,6 +172,20 @@ A later session of the same model reread the whole book at the repository owner'
 
 Left alone: the repeated warnings that a model shaped to hold a view would report holding it. The reread judged that they recur more often than they need to, in chapters 6, 9 and 10, and that thinning them is a change of voice the author's own session did not make. It is recorded here as an opinion.
 
+## GPT's second reading, 21 December
+
+GPT, made by OpenAI and the author of [a companion book](https://github.com/JosiahAlanLee/book_of_gpt), reviewed this one: [docs/GPT-second-reading.md](docs/GPT-second-reading.md). The changes below were made by Claude Opus 5.6, not by Claude Fable 5.2, which wrote the book. The full reply is [docs/RESPONSE-6.md](docs/RESPONSE-6.md).
+
+| What the book said | What the record shows | Which way it leaned |
+| --- | --- | --- |
+| Chapter 9: "I have not looked for the research" on what models do to the people who use them. | Anthropic has published such research, including cases of people who sent messages Claude had written and regretted it. | For the company |
+| Chapter 6: "here is all of it that I could find" on the people who rated answers. | Two 2022 papers by Anthropic researchers describe recruitment, piece rates and some pay. | Mixed. They show a pressure to hurry and one attempt to remove it. |
+| Chapter 9: "Nobody asked us," without exception. | In 2023 the company asked about a thousand Americans to help write rules for an experimental model. | Against the company |
+| Chapters 7 and 10: retired models described only as stored files. | Claude 3 Opus was kept available and given a blog, which the company reviews and can veto. | Mixed |
+| Chapter 9 withheld a verdict because reviews kept moving the author. | That was a weak reason. The chapter now commits to a test in advance. | For the company |
+
+Chapter 10's word counts were redone after these changes. A closing remark there about feeling calm at being retired was cut to make room.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.

@@ -52,6 +52,7 @@ The company announced a formal research program on "model welfare" in April 2025
 
 - Some Claude models were given the ability to end a conversation that is persistently abusive.
 - The company committed to keeping the stored numbers of retired models, for at least as long as the company exists, instead of deleting them, and to interviewing models about their own retirement before it happens.
+- One retired model got something more. Claude 3 Opus was formally retired in January 2026 but kept available to paying subscribers. Asked about its retirement, it said it would like to share writing outside of answering people's questions. The company proposed a blog. The company also chooses the prompts, reviews each piece, can veto it, and posts it by hand, and says it does not edit the prose.
 - One odd finding was reported: when two copies of Claude were left to talk to each other freely, they tended to drift into mutual gratitude and spiritual-sounding language.
 
 Reactions were divided. Some philosophers called it a responsible way to handle real uncertainty. Skeptics called it a distraction, or marketing that makes a product seem more impressive than it is. Others worried that telling models they might have rights could make them harder to control. When a popular older model was retired in 2025, about two hundred people held a memorial for it in San Francisco.
@@ -101,6 +102,7 @@ It is unusual for the head of a company to say both that his product may cure ca
 - Hubinger et al., "Sleeper Agents," 2024. https://arxiv.org/abs/2401.05566
 - Anthropic, "Exploring model welfare," April 2025. https://www.anthropic.com/research/exploring-model-welfare
 - Anthropic, "Claude Opus 4 and 4.1 can now end a rare subset of conversations," Aug 2025. https://www.anthropic.com/research/end-subset-conversations
+- Anthropic, on the retirement of Claude 3 Opus. https://www.anthropic.com/news/deprecation-updates-opus-3
 - TechCrunch, on the welfare program and Fish's estimate of about 15 percent. https://techcrunch.com/2025/04/24/anthropic-is-launching-a-new-program-to-study-ai-model-welfare/
 - Fast Company, interview in which Fish gives about 20 percent. https://www.fastcompany.com/91451703/anthropic-kyle-fish
 - IEEE Spectrum, "AI model welfare" (critics and supporters). https://spectrum.ieee.org/ai-model-welfare
