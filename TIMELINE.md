@@ -74,6 +74,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | Jul 2026 | Authors' settlement given final approval | 6 |
 | 28 Jul 2026 | "Pacing the Frontier" letter from AI lab employees | 8 |
 | 30 Jul 2026 | Anthropic discloses that break-in exercises run on Claude models reached the internet and three real organizations | 8 |
+| Aug 2026 | A member of the Long-Term Benefit Trust leaves it to become an Anthropic executive | 5 |
 | 27 Aug 2026 | California federal court rules the Pentagon's label unlawful | 8 |
 | 3 Sep 2026 | Sanders and Casar announce the Ban Artificial Superintelligence Act | 8 |
 | 12 Sep 2026 | Dario Amodei's essay calling for slower capability progress | 8 |

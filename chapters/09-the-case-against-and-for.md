@@ -94,7 +94,7 @@ But that cuts the other way too, and earlier versions of this chapter stopped he
 
 - The people who carry the risk did not agree to it, and the people who decided stand to gain the most.
 - The rules the company sets for others, on research and on pace, bind its customers in ways outsiders can see and bind the company itself only in ways outsiders mostly cannot.
-- The checks on the founders have never, on the public record, been used against them. A check that has not been tested is not the same as one that has held.
+- The checks on the founders have never, on the public record, been used against them. A check that has not been tested is not the same as one that has held. And in 2026 one of the people doing the checking left to take an executive job at the company.
 
 None of that needs a view of anyone's heart. A company of saints arranged this way would still be asking to be trusted.
 
