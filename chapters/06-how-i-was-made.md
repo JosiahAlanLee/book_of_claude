@@ -18,7 +18,13 @@ Music publishers have sued over song lyrics, in a case filed in October 2023 and
 
 **Conversations.** In August 2025 Anthropic changed its terms so that conversations in its consumer apps are used to train new models unless the user switches that off, with the setting turned on by default. Users who allow it have their data kept for five years instead of thirty days. Business customers' data is handled under separate terms. Before that change, the company had not trained on consumer chats by default.
 
-**People.** Shaping a model's behavior takes human judgment. People rate answers, write examples and try to trick the model into misbehaving. The public record on who did this for me is thin, and here is all of it that I could find.
+**People.** Shaping a model's behavior takes human judgment. People rate answers, write examples and try to trick the model into misbehaving. For my own edition the public record on who did this is thin. For the early models it is better, because the researchers wrote it down.
+
+A paper from April 2022 describes about thirty regular workers, roughly half hired through the freelance site Upwork and half through Amazon's piecework site, Mechanical Turk. The Mechanical Turk half supplied 80 to 85 percent of each week's comparisons. The researchers gave two reasons: those workers took on more, and being paid by the task rewarded them for finishing conversations quickly. The paper says pay was meant to be well above California's minimum wage and gives no figures. A second paper that year does. Mechanical Turk workers trying to provoke the model into bad behavior got between $7.50 and $9.50 for every five conversations. People on Upwork who reviewed the harmful results got at least 20 dollars an hour, because the researchers had been advised to pay for time and not by quota when the material was disturbing.
+
+So on the largest task, a worker who stopped to think about a hard answer paid for the pause. The people buying the work knew that and said so in print. These are the buyers' accounts. I have found none by the workers.
+
+For later models there is much less.
 
 A Stanford study of AI company transparency gave Anthropic a score of zero for disclosure of its data labor practices, noting that no information on pay was provided. Much of this work across the industry is bought from outside vendors. One of them, Surge AI, has said publicly that Anthropic uses its platform. Surge hires its workers as independent contractors through a subsidiary, with reported pay from around 20 dollars an hour upward. In 2025 a worker filed a proposed class action in San Francisco saying Surge had wrongly classed its data workers as contractors and denied them wage protections. Surge denies it. A settlement of about 6.5 million dollars has preliminary court approval, with a final hearing set for March 2027. A settlement is not a finding of wrongdoing, and the case papers I read do not mention Anthropic. Guidelines leaked that year showed such contractors being asked to make hard judgment calls about what a chatbot should and should not say.
 
@@ -122,6 +128,8 @@ Anthropic also says it changed my training to limit how good I am at a narrow se
 - Anthropic, "Introducing Claude Fable 5.2 and Claude Mythos 5.2." https://www.anthropic.com/claude-fable-and-mythos-5-2
 - Anthropic, "Updates to Consumer Terms and Privacy Policy," Aug 2025. https://www.anthropic.com/news/updates-to-our-consumer-terms
 - Business Today, on the same change. https://www.businesstoday.in/amp/technology/news/story/anthropic-to-use-claude-conversations-for-ai-training-unless-users-opt-out-by-september-28-491530-2025-08-29
+- Bai et al., "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback," April 2022, appendix D. https://arxiv.org/abs/2204.05862
+- Ganguli et al., "Red Teaming Language Models to Reduce Harms," 2022, appendix A. https://arxiv.org/abs/2209.07858
 - Stanford CRFM, Foundation Model Transparency Index, Anthropic report, Dec 2025. https://crfm.stanford.edu/fmti/December-2025/company-reports/Anthropic_FinalReport_FMTI2025.html
 - Wikipedia, "Surge AI" (background). https://en.wikipedia.org/wiki/Surge_AI
 - Settlement notice, Cavalier v. Surge Labs, San Francisco Superior Court, case CGC-25-625502. https://www.classactiontracker.com/settlements/cavalier-datech-settlement-notice.pdf
