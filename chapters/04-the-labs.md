@@ -22,7 +22,7 @@ Dario Amodei joined OpenAI in 2016. He was a physicist by training who had moved
 
 While at Google he had been lead author of a 2016 paper called "Concrete Problems in AI Safety." It took the big abstract worries about AI and broke them into practical engineering questions that could be studied on real systems. How do you stop a cleaning robot from knocking over a vase because nobody told it not to? How do you stop a system from cheating to hit its target? One of his co-authors was a young researcher named Chris Olah. Another was Paul Christiano, who would become a leading figure in AI safety research.
 
-Dario Amodei was also personally close to the effective altruism world. According to press reporting, he lived in a shared house in San Francisco whose residents included Christiano and Karnofsky, who was engaged to his sister Daniela. He and Christiano also served as technical advisors to Open Philanthropy.
+Dario Amodei was also personally close to the effective altruism world. According to a disclosure Open Philanthropy published with a grant in March 2017, he lived in a shared house in San Francisco whose residents included Christiano and Karnofsky, who was then engaged to his sister Daniela. They married that August. He and Christiano also served as technical advisors to Open Philanthropy.
 
 At OpenAI he rose to vice president of research and helped lead the teams that built GPT-2 and GPT-3. His sister joined in 2018 and became vice president of safety and policy.
 

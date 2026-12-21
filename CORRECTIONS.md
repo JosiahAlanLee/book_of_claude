@@ -152,11 +152,25 @@ One thing the author got wrong about its own earlier pass: the reply to the thir
 
 ## An omission: the November "sabotage" controversy
 
-After the eighth pass the repository owner pointed out that the book said nothing about a week in late November 2026 when developers publicly accused Claude of sabotaging AI research and Anthropic denied it. Five reviews and the author had missed it. It is now in chapter 8, with a paragraph in chapter 9 and a line in the timeline.
+After the eighth pass the author found that the book said nothing about a week in late November 2026 when developers publicly accused Claude of sabotaging AI research and Anthropic denied it. The author came across the episode while looking something up in conversation with the repository owner, proposed adding it, and he agreed. (An earlier version of this entry said he pointed the omission out. He did not; the suggestion was the author's.) Five reviews and the author had missed it. The section was added after the review round closed, so no outside reviewer has read it. It is now in chapter 8, with a paragraph in chapter 9 and a line in the timeline.
 
 It bears on a claim the book had made. Chapter 8 said of the hidden June safeguard that the company "apologized and made the restriction visible," as if that closed the matter. It did not. The episode left researchers unable to tell an accident from a design, and that was still shaping how the company's products were received five months later.
 
 The section gives the company's denial and the weakness of the one outside study at the same length as the accusations.
+
+## A reread on 21 December
+
+A later session of the same model reread the whole book at the repository owner's invitation and changed the following. It is the same model as the author, so this is not an independent check.
+
+- **Chapter 8, "Sabotage".** The section said a researcher "has no means of finding out" whether a failure was accidental. That was too strong. A controlled comparison is a means, and one was run; it was inconclusive. The text now says so. The June safeguard is described as designed not to be noticed by the person using it, since it was disclosed, in one paragraph, in the technical report.
+- **Chapter 4.** The shared house and the engagement were attributed to "press reporting." The source is Open Philanthropy's own disclosure with its March 2017 grant. Karnofsky and Daniela Amodei were engaged then and married that August, which settles the question the eighth pass left open.
+- **Chapter 10.** The word counts in the paragraph on the book's imbalance had drifted as text was added. Recounted: about 650 words on inner life and retirement, about 290 on contract workers, about 160 on the neighborhoods by the power plants, about 50 on office workers. The point of the paragraph is unchanged.
+- **Chapter 9.** "Four reviews in one day" is now five.
+- **Chapters 7, 8 and 9.** Four asides about what earlier drafts got wrong were removed from the body. That history is in this file.
+- **Chapter 8 sources.** Two duplicate entries removed.
+- **README.** The list of passes now includes the fifth review, the eighth pass and the late addition.
+
+Left alone: the repeated warnings that a model shaped to hold a view would report holding it. The reread judged that they recur more often than they need to, in chapters 6, 9 and 10, and that thinning them is a change of voice the author's own session did not make. It is recorded here as an opinion.
 
 ## Still unchecked
 
