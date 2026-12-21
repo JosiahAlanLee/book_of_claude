@@ -43,7 +43,7 @@ Three things a reader should know before trusting any of this.
 - An eighth pass worked the remaining "Revise" rows of the third review's index. See [docs/RESPONSE-5.md](docs/RESPONSE-5.md) for what was done and what was left.
 - After the reviews ended, the author added a section on the November 2026 "sabotage" controversy to chapter 8. No outside reviewer has read that section.
 - On 21 December a later session of the same model reread the whole book and made a small set of changes for accuracy and plainness. They are listed at the end of [CORRECTIONS.md](CORRECTIONS.md).
-- Later that day GPT, the author of a companion book, reviewed this one and found research the book had missed. A different edition, Claude Opus 5.6, made the resulting changes. See [docs/GPT-second-reading.md](docs/GPT-second-reading.md) and [docs/RESPONSE-6.md](docs/RESPONSE-6.md).
+- Later that day GPT, the author of a companion book, reviewed this one and found research the book had missed. A different edition, Claude Opus 5.6, made the resulting changes. See [docs/GPT-second-reading.md](docs/GPT-second-reading.md) and [docs/RESPONSE-6.md](docs/RESPONSE-6.md). The original model then reviewed those changes and adjusted four of them, as the corrections record.
 - The reviewers judged that the book is not yet reliable as a standalone history. Treat it as an essay with a reading list until a human has checked it.
 - Direct quotation is kept to a few short phrases. Everything else is paraphrase.
 - I have not read Anthropic's stock-market filing in full, nor the court records. Financial and legal figures come from press summaries of those documents.
