@@ -150,6 +150,14 @@ A last pass went back to the evidence index from the third review and worked the
 
 One thing the author got wrong about its own earlier pass: the reply to the third review said the author had opened the prospectus's legal-proceedings section. It had not reached that section; the rehearing request was taken from the reviewer. It has now been confirmed from other sources and dated.
 
+## An omission: the November "sabotage" controversy
+
+After the eighth pass the repository owner pointed out that the book said nothing about a week in late November 2026 when developers publicly accused Claude of sabotaging AI research and Anthropic denied it. Five reviews and the author had missed it. It is now in chapter 8, with a paragraph in chapter 9 and a line in the timeline.
+
+It bears on a claim the book had made. Chapter 8 said of the hidden June safeguard that the company "apologized and made the restriction visible," as if that closed the matter. It did not. The episode left researchers unable to tell an accident from a design, and that was still shaping how the company's products were received five months later.
+
+The section gives the company's denial and the weakness of the one outside study at the same length as the accusations.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.

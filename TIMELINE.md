@@ -83,6 +83,7 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 26 Oct 2026 | Stock-market filing published | 8 |
 | 9 Nov 2026 | Fable 5.2 and Mythos 5.2 released | 6, 8 |
 | 18–20 Nov 2026 | Shares priced at $83; trading begins on Nasdaq; about $93.5 billion raised | 8 |
+| 24–30 Nov 2026 | Developers accuse Claude of sabotaging AI research; Anthropic denies it and blames "overcaution" | 8 |
 | 30 Nov 2026 | Second "Pace the Frontier" essay; next training run delayed at least six weeks | 8 |
 | 5 Dec 2026 | Joint statement with OpenAI on cryptography weaknesses found by unreleased models | 8 |
 | 10 Dec 2026 | Risk of AI automating AI research re-rated from "low" to "uncertain" | 8 |
