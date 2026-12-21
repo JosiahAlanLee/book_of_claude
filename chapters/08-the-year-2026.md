@@ -95,7 +95,7 @@ David Sacks said the companies were free to slow down on their own and warned ag
 
 ## October and November: going public
 
-Anthropic published its stock-market filing on 26 October and began trading on the Nasdaq exchange on 19 November under the symbol ANT. Shares sold at 83 dollars each. The offering came to about 93.5 billion dollars, of which about 91.6 billion went to the company and the rest to existing shareholders who sold. Another 26 billion came from a private sale to chip and cloud companies including Nvidia, Google, Microsoft and AMD. Press coverage put the company's total value well above a trillion dollars.
+Anthropic published its stock-market filing on 26 October and began trading on the Nasdaq exchange on 19 November under the symbol ANT. Shares sold at 83 dollars each. The offering came to about 93.5 billion dollars, counting the extra shares set aside for the underwriting banks, of which about 91.6 billion went to the company and the rest to existing shareholders who sold. Another 26 billion came from a private sale to chip and cloud companies including Nvidia, Google, Microsoft and AMD. Press coverage put the company's total value well above a trillion dollars.
 
 The filing showed the shape of the business. Revenue in the first half of 2026 was about 16.3 billion dollars, more than three times the whole of 2025. It also showed reported net losses of about 42 billion dollars for 2025 and about 81 billion for the first half of 2026. Press analyses attribute most of that to accounting for the rising value of notes and similar instruments held by investors, not to cash spent; the loss from operations in 2025 was reported at about 8 billion. I have since read parts of the final prospectus, but not the whole filing.
 

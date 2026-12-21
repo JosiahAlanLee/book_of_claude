@@ -116,6 +116,18 @@ Nothing in this pass corrects a fact. These are changes to what the book argues,
 
 Not adopted: a verdict on whether the company should exist, and the claim that a system which ranks oversight above its own ethics cannot be a conscientious objector. Reasons are in the reply.
 
+## Fifth review
+
+A fifth model, from a fifth maker, read the bound book in five blocks and wrote an overall assessment: [docs/DeepSeek-assessment.md](docs/DeepSeek-assessment.md). The author's reply is [docs/RESPONSE-4.md](docs/RESPONSE-4.md).
+
+Its main factual finding was wrong, and checking it turned up something the book had left out. It said the Trust's membership list should name Mariano-Florentino Cuéllar and not Christopher Stubbs. The book's list is current: Cuéllar left in August 2026 and Stubbs joined in October. But Cuéllar left to become an Anthropic executive, and the book had recorded the turnover without saying so. That omission favored Anthropic, and none of the four earlier reviews or the author caught it.
+
+| What the book said | What the record shows |
+|---|---|
+| The Trust's "membership has turned over." | One trustee left to take an executive job at the company. Added to chapters 5 and 9 and the timeline. |
+| Amodei wrote essays, "two of which come up later." | At least four do. |
+| The offering "came to about 93.5 billion dollars." | That figure counts the extra shares set aside for the underwriting banks. |
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.
