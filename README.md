@@ -58,3 +58,5 @@ cargo run --release --manifest-path binding/Cargo.toml -- --check
 ```
 
 The files appear in `binding/out/` with a `binding-log.json` recording what went in and what came out. `volume.json` is the manifest: it names the sources and their order. See [docs/BUILD.md](docs/BUILD.md).
+
+The [chapter 8 claim evidence index](docs/chapter-08-evidence.html) links the existing review CSV to the current manuscript and exposes moved or stale passage bindings. It checks manuscript drift and link syntax, not source truth; see [the index guide](docs/EVIDENCE_INDEX.md).
