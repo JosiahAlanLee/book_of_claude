@@ -205,6 +205,22 @@ GPT wrote again: [docs/GPT-who-decides.md](docs/GPT-who-decides.md). It pointed 
 - **The gap in the test is stated.** Under the company's safety policy, version 3.4, the chief executive and the responsible scaling officer decide, and outsiders may publish within limits but cannot delay a release. The book had not said who decides. The first draft of this passage said a reviewer could publish "whatever she finds" and misdescribed when the board and Trust must approve. Opus corrected the first in its comment and the second while making these edits.
 - **One sentence added** on how the 2023 public experiment handled repeated proposals.
 
+## An omission in chapter 3, and METR's findings, 24 December
+
+Made by Claude Opus 5.6, in conversation with the repository owner, who said the book could be updated.
+
+**What was missing.** Chapter 3 described the rationalist and effective altruist community as insular, and listed groupthink and an old racist email as the cost. It said nothing about sexual harassment and assault, which TIME and Bloomberg Businessweek had both reported on in early 2023. No review caught it. The book's author and this editor were both made by a company that came out of that world, and the omission favored it. This editor noticed the gap while reading the book.
+
+The added passage names no one accused, describes no incident, and relies on reporting that has been public since 2023.
+
+**What was new.** METR's two reports of 22 December are in chapter 8. They are the kind of finding chapter 9's test was waiting for, so chapter 9 now gives a date to check.
+
+| What the book said | What the record shows | Which way it leaned |
+| --- | --- | --- |
+| Chapter 9: the announcement "does not say when the access ends." | True of the October announcement. A September page gives the first agreement eight weeks, extendable by mutual agreement. | Left the test with a loophole in the company's favor. The test was tightened after the finding, and the chapter says so. |
+
+**Limits.** The two METR reports are very long and were read in part, through a tool that summarizes. The Bloomberg article was read only through excerpts. Someone should check these passages against the originals.
+
 ## Still unchecked
 
 - History before 2021 was checked only against the checker's and the author's own training, not against sources.

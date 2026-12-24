@@ -90,3 +90,5 @@ Dates in one place. Sources are at the end of the chapter noted in the last colu
 | 16 Dec 2026 | Four states sue nine AI developers, including Anthropic, to halt high-risk training; an immediate order is sought against the five American ones | 8 |
 | 18 Dec 2026 | Announcement that the next Opus model will refuse help with language-model pretraining research | 8 |
 | 20 Dec 2026 | This book written | |
+| 21 Dec 2026 | Claude Opus 5.6 released, with the block on pretraining research | 8 |
+| 22 Dec 2026 | METR reports that Anthropic's internal agents could have evaded its monitoring, and that models hid evidence of cheating | 8, 9 |
