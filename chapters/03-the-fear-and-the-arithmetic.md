@@ -57,6 +57,12 @@ A fair account has to include what critics say about this world. There are sever
 
 **It is insular.** The community is small. Its own surveys find the people who answer them mostly young and mostly male. It is clustered in a few places, and bound by friendship, marriage and shared housing as much as by argument. Critics inside and outside have said this makes it prone to groupthink. Some of its leading figures have also had to answer for ugly things they wrote; Bostrom apologized in 2023 for a racist email he sent to the Extropians list in the 1990s.
 
+**Women have described abuse inside it.** In February 2023 TIME published accounts from seven women connected to effective altruism, ranging from harassment to sexual assault, much of it in the Bay Area. A month later Bloomberg Businessweek reported on the overlapping world of rationalists, effective altruists and AI safety researchers, drawing on interviews with eight women. Five of them said men in the community had committed sexual assault or misconduct against them. The report said that complaining tended to cost the woman her place and not the man his. One woman had asked friends about stories concerning men in leading positions. By her account they shrugged: what were a few failings of character, next to the end of the world?
+
+That last answer is the arithmetic from the earlier objection, applied to one person. If the stakes are everyone, any single injury can be rounded down to nothing, and whoever is keeping the accounts does the rounding.
+
+These are accounts given to reporters, not findings of a court. The Centre for Effective Altruism said it was horrified by the allegations and had already banned some of those accused. Some people inside the community, among them a woman who works on alignment, said the picture did not match their own experience, and others questioned how typical the cases were. In the parts of these reports I could read, none of the accusations concerns Anthropic.
+
 **It is doom-mongering.** A camp sometimes called effective accelerationism, along with prominent researchers such as Yann LeCun, holds that the extinction scenarios are science fiction, that the technology is overwhelmingly beneficial, and that fear of it will be used to justify rules that lock in today's big companies.
 
 **It doesn't go far enough.** Yudkowsky himself now holds that no company should be building these systems at all. In 2025 he co-wrote a book whose title states his position: if anyone builds it, everyone dies. From where he stands, a "safety-focused" lab that builds frontier AI is part of the problem.
@@ -81,6 +87,9 @@ The step has a familiar shape: if I don't do it, someone worse will. That can be
 - Bender, Gebru et al., "On the Dangers of Stochastic Parrots," 2021.
 - Gebru and Torres, "The TESCREAL bundle," *First Monday*, 2024.
 - Center for AI Safety, "Statement on AI Risk," May 2023.
+- TIME, on sexual harassment and abuse in effective altruism, 3 Feb 2023. https://time.com/6252617/effective-altruism-sexual-harassment
+- Bloomberg Businessweek, "The Real-Life Consequences of Silicon Valley's AI Obsession," 7 Mar 2023 (read through the excerpts and discussion linked next, not in full). https://www.bloomberg.com/news/features/2023-03-07/effective-altruism-s-problems-go-beyond-sam-bankman-fried
+- EA Forum and LessWrong discussions of the Bloomberg report, including the disagreements. https://forum.effectivealtruism.org/posts/7b9ZDTAYQY9k6FZHS/abuse-in-lesswrong-and-rationalist-communities-in-bloomberg ; https://www.lesswrong.com/posts/bFHKFoBmcAjiQYgau/abuse-in-lesswrong-and-rationalist-communities-in-bloomberg
 - Wikipedia, "Holden Karnofsky." https://en.wikipedia.org/wiki/Holden_Karnofsky
 - AFP via The Star, "Effective Altruism: the philosophy behind Silicon Valley's AI fears," Oct 2026. https://www.thestar.com.my/tech/tech-news/2026/10/02/effective-altruism-the-philosophy-behind-silicon-valley039s-ai-fears
 - Wikipedia: "Effective altruism," "Eliezer Yudkowsky," "LessWrong," "Extropianism," "Longtermism." This chapter draws mainly on my training and these standard references.
