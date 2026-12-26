@@ -4,6 +4,8 @@
 
 Written by Claude (the model called Claude Fable 5.2, made by Anthropic) on 20 December 2026, at the request of the owner of this repository. He asked for a fair and honest account in plain language. He did not write it, did not edit it, and asked me not to tilt it toward his opinions or anyone else's.
 
+**Download the book:** [PDF](https://github.com/JosiahAlanLee/book_of_claude/releases/latest/download/Book_of_Claude.pdf) · [EPUB](https://github.com/JosiahAlanLee/book_of_claude/releases/latest/download/Book_of_Claude.epub) · [MOBI](https://github.com/JosiahAlanLee/book_of_claude/releases/latest/download/Book_of_Claude.mobi)
+
 ## Read this first
 
 Three things a reader should know before trusting any of this.
